@@ -11,11 +11,15 @@ The physical-variable equations in Appendix B of [Clamond2024](@cite) follow the
 
 [tut_zakharov_order-1](@example)
 
+[The elevation completes one cycle while the surface potential completes three. The cubic elevation rate has positive and negative lobes that cancel in the mean.](@drawing:order-input)
+
 ## Raise only the order
 
-Keep 33 nodes, the conformal wave of [Clamond2018b](@cite) and the stopping time fixed. Compare changes after one circuit at orders three, five and seven. A decreasing sequence here tests this wave and interval.
+Keep 33 nodes, the conformal wave of [Clamond2018b](@cite) and the stopping time fixed. Compare the relative elevation errors after one circuit at orders three, five and seven. A decreasing sequence here tests this wave and interval.
 
 [tut_zakharov_order-2](@example)
+
+[The solid curve follows the order-three wave over its reference period T. The dashed curve magnifies the computed elevation minus the translated initial profile by a factor of 1000.](@animation:order-motion)
 
 ## Retain the outer products
 
@@ -23,9 +27,13 @@ The rule of [Dommermuth1987](@cite) predicts a nonzero mean for the chosen pair 
 
 [tut_zakharov_order-3](@example)
 
+A vanishing mean does not tell us how far the crest has travelled. Return to the 33-node train and subtract the initial wave translated at its conformal speed at each time. Divide the norm of this difference by the initial elevation norm.
+
+[The relative elevation error drops by about two orders of magnitude with each increase of two in amplitude order. The logarithmic plot starts at the first positive sample time.](@drawing:order-error)
+
 ## Move the band edge
 
-A second failure can occur even with the consistent rule. Perturb the same harmonic 112 by the same coefficient on two bands. Measure the high-mode difference in a linear energy norm after two periods. Moving the boundary reduces the gain in this case.
+A second failure can occur even with the consistent rule. Perturb harmonic 112 by the same amount on both bands. After two periods measure the difference in the linear energy norm over harmonics from 64 to the cutoff. Moving the boundary reduces the gain in this case.
 
 [tut_zakharov_order-4](@example)
 

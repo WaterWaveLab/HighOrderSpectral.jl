@@ -1,0 +1,750 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 308.55976" role="img" aria-label="The carrier travels right while an independent second-harmonic disturbance travels left. Their crests meet again at the resonant step." stroke-linejoin="round" stroke-linecap="butt">
+ <title>A second encounter after one step</title><desc>The carrier travels right while an independent second-harmonic disturbance travels left. Their crests meet again at the resonant step.</desc><defs>
+  </defs>
+ <g id="step-encounter-figure_1">
+  <g id="step-encounter-patch_1">
+   <path d="M 0 308.55976  L 439.67952 308.55976  L 439.67952 0  L 0 0  L 0 308.55976  z " fill="none" />
+  </g>
+  <g id="step-encounter-axes_1">
+   <g id="step-encounter-patch_2">
+    <path d="M 35.016328 157.110156  L 220.285184 157.110156  L 220.285184 60.519314  L 35.016328 60.519314  L 35.016328 157.110156  z " fill="none" />
+   </g>
+   <g id="step-encounter-matplotlib.axis_1">
+    <g id="step-encounter-xtick_1">
+     <g id="step-encounter-line2d_1">
+      <defs>
+       <path id="step-encounter-m613b84b043" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="35.016328" y="157.110156" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_2">
+     <g id="step-encounter-line2d_2">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="81.333542" y="157.110156" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_3">
+     <g id="step-encounter-line2d_3">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="127.650756" y="157.110156" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_4">
+     <g id="step-encounter-line2d_4">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="173.96797" y="157.110156" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_5">
+     <g id="step-encounter-line2d_5">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="220.285184" y="157.110156" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="step-encounter-matplotlib.axis_2">
+    <g id="step-encounter-ytick_1">
+     <g id="step-encounter-line2d_6">
+      <defs>
+       <path id="step-encounter-m0dce491828" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#step-encounter-m0dce491828" x="35.016328" y="149.060919" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_1">
+
+      <g transform="translate(18.826328 152.376271) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <defs>
+        <path id="step-encounter-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="step-encounter-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#step-encounter-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#step-encounter-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-ytick_2">
+     <g id="step-encounter-line2d_7">
+      <g>
+       <use xlink:href="#step-encounter-m0dce491828" x="35.016328" y="108.814735" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_2">
+
+      <g transform="translate(24.051328 112.130087) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <defs>
+        <path id="step-encounter-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#step-encounter-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-ytick_3">
+     <g id="step-encounter-line2d_8">
+      <g>
+       <use xlink:href="#step-encounter-m0dce491828" x="35.016328" y="68.568551" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_3">
+
+      <g transform="translate(24.051328 71.883902) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#step-encounter-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-text_4">
+
+     <g transform="translate(12.368672 154.465126) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c" class="labels">
+      <defs>
+       <path id="step-encounter-LinLibertineO-4e" d="M 3558 3277  L 3558 1184  C 3558 1062 3558 992 3514 992  C 3488 992 3392 1107 3206 1344  L 1011 4128  L 147 4141  C 109 4102 109 3968 147 3930  C 422 3910 614 3686 653 3520  L 653 851  C 653 282 544 243 96 198  C 58 160 58 26 96 -13  C 371 -6 659 0 813 0  C 960 0 1254 -6 1523 -13  C 1562 26 1562 160 1523 198  C 1075 243 966 269 966 851  L 966 2810  C 966 3027 966 3123 1018 3123  C 1056 3123 1126 3053 1235 2912  L 3469 90  C 3539 -6 3622 -64 3725 -64  C 3814 -64 3872 13 3872 134  L 3872 3277  C 3872 3846 3981 3885 4429 3930  C 4467 3968 4467 4102 4429 4141  C 4166 4134 3859 4128 3712 4128  C 3571 4128 3283 4134 3002 4141  C 2963 4102 2963 3968 3002 3930  C 3450 3885 3558 3859 3558 3277  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#step-encounter-LinLibertineO-4e" />
+      <use xlink:href="#step-encounter-LinLibertineO-6f" transform="translate(69.899994 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-72" transform="translate(120.299988 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6d" transform="translate(157.499985 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-61" transform="translate(236.499969 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6c" transform="translate(282.199966 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-69" transform="translate(308.59996 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-73" transform="translate(335.699951 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(374.699936 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-64" transform="translate(419.399933 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-20" transform="translate(469.999924 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(494.999908 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6c" transform="translate(539.699905 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(566.099899 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-76" transform="translate(610.799896 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-61" transform="translate(660.499893 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-74" transform="translate(706.19989 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-69" transform="translate(737.799881 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6f" transform="translate(764.899872 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6e" transform="translate(815.299866 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="step-encounter-line2d_9">
+    <path d="M 35.016328 108.814735  L 220.285184 108.814735  " clip-path="url(#step-encounter-p93829669d8)" fill="none" stroke-dasharray="0.7,1.155" stroke-dashoffset="0" stroke="#5c6670" stroke-width="0.7" class="axes" />
+   </g>
+   <g id="step-encounter-line2d_10">
+    <path d="M 35.016328 68.568551  L 37.262011 68.685215  L 39.507694 69.03453  L 41.753377 69.614472  L 43.999061 70.421678  L 46.244744 71.451468  L 48.490427 72.697872  L 51.297531 74.549367  L 54.104634 76.711174  L 56.911738 79.163715  L 59.718842 81.884781  L 63.087367 85.469658  L 67.017312 90.033156  L 71.508679 95.651497  L 77.122886 103.087106  L 92.281247 123.416361  L 96.772613 128.937827  L 100.702559 133.390982  L 104.071084 136.863813  L 106.878187 139.480295  L 109.685291 141.819065  L 112.492395 143.858942  L 115.299499 145.581454  L 117.545182 146.720377  L 119.790865 147.639541  L 122.036548 148.333618  L 124.282231 148.798584  L 126.527915 149.031743  L 128.773598 149.031743  L 131.019281 148.798584  L 133.264964 148.333618  L 135.510647 147.639541  L 137.75633 146.720377  L 140.002013 145.581454  L 142.247696 144.229375  L 145.0548 142.251583  L 147.861904 139.970981  L 150.669008 137.408223  L 154.037533 133.993314  L 157.406057 130.250164  L 161.336003 125.533604  L 165.827369 119.785264  L 172.002997 111.49475  L 183.231413 96.37798  L 187.722779 90.714247  L 191.652725 86.098049  L 195.021249 82.459089  L 198.389774 79.163715  L 201.196878 76.711174  L 204.003982 74.549367  L 206.811085 72.697872  L 209.056769 71.451468  L 211.302452 70.421678  L 213.548135 69.614472  L 215.793818 69.03453  L 218.039501 68.685215  L 220.285184 68.568551  L 220.285184 68.568551  " clip-path="url(#step-encounter-p93829669d8)" fill="none" stroke="#17365d" stroke-width="1.65" stroke-linecap="square" class="curve" />
+   </g>
+   <g id="step-encounter-line2d_11">
+    <path d="M 35.016328 68.568551  L 36.13917 68.685215  L 37.262011 69.03453  L 38.384853 69.614472  L 39.507694 70.421678  L 40.630536 71.451468  L 42.314798 73.400095  L 43.999061 75.810405  L 45.683323 78.650978  L 47.367585 81.884781  L 49.613268 86.734676  L 51.858951 92.095866  L 55.227476 100.822226  L 64.771629 126.22757  L 67.578733 132.779741  L 69.824416 137.408223  L 71.508679 140.450373  L 73.192941 143.080103  L 74.877203 145.263132  L 76.561466 146.971001  L 77.684307 147.834342  L 78.807149 148.471467  L 79.92999 148.878682  L 81.052832 149.053625  L 82.175673 148.995282  L 83.298515 148.703992  L 84.421356 148.181444  L 85.544198 147.430666  L 86.667039 146.456012  L 87.789881 145.263132  L 89.474143 143.080103  L 91.158406 140.450373  L 92.842668 137.408223  L 95.088351 132.779741  L 97.334034 127.596314  L 100.141138 120.520499  L 104.632504 108.431598  L 109.685291 94.929787  L 112.492395 88.031708  L 114.738078 83.042951  L 116.983761 78.650978  L 118.668024 75.810405  L 120.352286 73.400095  L 122.036548 71.451468  L 123.15939 70.421678  L 124.282231 69.614472  L 125.405073 69.03453  L 126.527915 68.685215  L 127.650756 68.568551  L 128.773598 68.685215  L 129.896439 69.03453  L 131.019281 69.614472  L 132.142122 70.421678  L 133.264964 71.451468  L 134.949226 73.400095  L 136.633489 75.810405  L 138.317751 78.650978  L 140.002013 81.884781  L 142.247696 86.734676  L 144.493379 92.095866  L 147.861904 100.822226  L 157.406057 126.22757  L 160.213161 132.779741  L 162.458844 137.408223  L 164.143107 140.450373  L 165.827369 143.080103  L 167.511631 145.263132  L 169.195893 146.971001  L 170.318735 147.834342  L 171.441577 148.471467  L 172.564418 148.878682  L 173.68726 149.053625  L 174.810101 148.995282  L 175.932943 148.703992  L 177.055784 148.181444  L 178.178626 147.430666  L 179.301467 146.456012  L 180.424309 145.263132  L 182.108571 143.080103  L 183.792834 140.450373  L 185.477096 137.408223  L 187.722779 132.779741  L 189.968462 127.596314  L 192.775566 120.520499  L 197.266932 108.431598  L 202.319719 94.929787  L 205.126823 88.031708  L 207.372506 83.042951  L 209.618189 78.650978  L 211.302452 75.810405  L 212.986714 73.400095  L 214.670976 71.451468  L 215.793818 70.421678  L 216.916659 69.614472  L 218.039501 69.03453  L 219.162343 68.685215  L 220.285184 68.568551  L 220.285184 68.568551  " clip-path="url(#step-encounter-p93829669d8)" fill="none" stroke-dasharray="8.25,3.3" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.65" />
+   </g>
+   <g id="step-encounter-patch_3">
+    <path d="M 35.016328 157.110156  L 35.016328 60.519314  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="step-encounter-patch_4">
+    <path d="M 35.016328 157.110156  L 220.285184 157.110156  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="step-encounter-text_5">
+
+    <g transform="translate(35.016328 56.519314) scale(0.11 -0.11)" fill="#1c1c1c" class="labels">
+     <defs>
+      <path id="step-encounter-LinLibertineOI-74" d="M 1190 2746  L 851 2726  C 730 2720 685 2669 672 2618  C 666 2598 646 2522 646 2509  C 646 2496 666 2496 685 2496  L 1133 2496  L 742 755  C 691 544 653 352 653 230  C 653 0 768 -64 966 -64  C 1248 -64 1670 198 1894 595  C 1875 678 1830 717 1754 717  C 1459 384 1344 320 1242 320  C 1222 320 1158 333 1158 410  C 1158 467 1178 595 1229 813  L 1606 2496  L 2234 2496  C 2310 2528 2368 2694 2298 2746  L 1664 2746  L 1728 3034  C 1754 3149 1811 3341 1811 3418  C 1811 3526 1760 3590 1555 3590  C 1325 3590 1331 3302 1274 3066  L 1190 2746  z " transform="scale(0.015625)" />
+      <path id="step-encounter-LinLibertineO-2f" d="M 1875 4134  L 1613 4134  L 96 -378  L 358 -378  L 1875 4134  z " transform="scale(0.015625)" />
+      <path id="step-encounter-LinLibertineOI-68" d="M 1120 461  L 1370 1523  C 1773 2048 2189 2426 2419 2426  C 2554 2426 2643 2387 2643 2189  C 2643 2099 2630 1978 2579 1760  L 2336 736  C 2285 531 2227 269 2227 147  C 2227 26 2298 -64 2490 -64  C 2797 -64 3085 154 3379 531  C 3360 589 3322 640 3232 640  C 3066 448 2880 320 2816 320  C 2765 320 2752 352 2752 429  C 2752 486 2784 627 2822 794  L 3066 1811  C 3117 2035 3149 2182 3149 2298  C 3149 2682 2976 2810 2726 2810  C 2394 2810 2054 2675 1472 1990  L 1862 3731  C 1952 4141 2022 4403 2022 4403  C 2022 4448 2003 4467 1946 4467  C 1773 4403 1312 4320 1050 4301  L 1030 4147  C 1030 4128 1037 4115 1062 4115  L 1261 4102  C 1344 4102 1395 4064 1395 3923  C 1395 3853 1376 3738 1350 3603  L 646 461  C 621 333 570 173 570 109  C 570 0 627 -64 832 -64  C 1075 -64 1069 218 1120 461  z " transform="scale(0.015625)" />
+      <path id="step-encounter-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+      <path id="step-encounter-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#step-encounter-LinLibertineOI-74" transform="translate(0 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-2f" transform="translate(30.699997 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineOI-68" transform="translate(62.999985 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-72" transform="translate(114.899979 -12.96875) scale(0.7)" />
+     <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(140.939977 -12.96875) scale(0.7)" />
+     <use xlink:href="#step-encounter-LinLibertineO-73" transform="translate(172.229974 -12.96875) scale(0.7)" />
+     <use xlink:href="#step-encounter-LinLibertineO-3d" transform="translate(217.385274 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(288.045256 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(334.545241 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(356.545226 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(403.04521 0.203125)" />
+    </g>
+   </g>
+  </g>
+  <g id="step-encounter-axes_2">
+   <g id="step-encounter-patch_5">
+    <path d="M 241.675664 157.110156  L 426.94452 157.110156  L 426.94452 60.519314  L 241.675664 60.519314  L 241.675664 157.110156  z " fill="none" />
+   </g>
+   <g id="step-encounter-matplotlib.axis_3">
+    <g id="step-encounter-xtick_6">
+     <g id="step-encounter-line2d_12">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="241.675664" y="157.110156" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_7">
+     <g id="step-encounter-line2d_13">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="287.992878" y="157.110156" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_8">
+     <g id="step-encounter-line2d_14">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="334.310092" y="157.110156" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_9">
+     <g id="step-encounter-line2d_15">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="380.627306" y="157.110156" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_10">
+     <g id="step-encounter-line2d_16">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="426.94452" y="157.110156" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="step-encounter-matplotlib.axis_4">
+    <g id="step-encounter-ytick_4">
+     <g id="step-encounter-line2d_17">
+      <g>
+       <use xlink:href="#step-encounter-m0dce491828" x="241.675664" y="149.060919" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-ytick_5">
+     <g id="step-encounter-line2d_18">
+      <g>
+       <use xlink:href="#step-encounter-m0dce491828" x="241.675664" y="108.814735" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-ytick_6">
+     <g id="step-encounter-line2d_19">
+      <g>
+       <use xlink:href="#step-encounter-m0dce491828" x="241.675664" y="68.568551" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="step-encounter-line2d_20">
+    <path d="M 241.675664 108.814735  L 426.94452 108.814735  " clip-path="url(#step-encounter-pc21553939e)" fill="none" stroke-dasharray="0.7,1.155" stroke-dashoffset="0" stroke="#5c6670" stroke-width="0.7" class="axes" />
+   </g>
+   <g id="step-encounter-line2d_21">
+    <path d="M 241.675664 75.906404  L 244.482768 73.853073  L 247.289872 72.116361  L 249.535555 70.965625  L 251.781238 70.03432  L 254.026921 69.327845  L 256.272604 68.850296  L 258.518287 68.604442  L 260.76397 68.591707  L 263.009654 68.812166  L 265.255337 69.26454  L 267.50102 69.946208  L 269.746703 70.853216  L 271.992386 71.980307  L 274.238069 73.320945  L 277.045173 75.285091  L 279.852277 77.552886  L 282.659381 80.103794  L 286.027905 83.505896  L 289.39643 87.237937  L 293.326375 91.943874  L 297.817742 97.683383  L 303.99337 105.967864  L 315.221786 121.092318  L 319.713152 126.765685  L 323.643097 131.393164  L 327.011622 135.043754  L 330.380147 138.352408  L 333.18725 140.817153  L 335.994354 142.99208  L 338.801458 144.857491  L 341.047141 146.115519  L 343.292824 147.157294  L 345.538508 147.976778  L 347.784191 148.569219  L 350.029874 148.931183  L 352.275557 149.060572  L 354.52124 148.956634  L 356.766923 148.619974  L 359.012606 148.052541  L 361.258289 147.257627  L 363.503972 146.23984  L 365.749655 145.00508  L 368.556759 143.167535  L 371.363863 141.018885  L 374.170967 138.578589  L 376.978071 135.868748  L 380.346596 132.295849  L 384.276541 127.744074  L 388.767907 122.135911  L 394.382115 114.707863  L 409.540476 94.36909  L 414.031842 88.83666  L 417.961788 84.371146  L 421.330312 80.88584  L 424.137416 78.257758  L 426.94452 75.906404  L 426.94452 75.906404  " clip-path="url(#step-encounter-pc21553939e)" fill="none" stroke="#17365d" stroke-width="1.65" stroke-linecap="square" class="curve" />
+   </g>
+   <g id="step-encounter-line2d_22">
+    <path d="M 241.675664 82.786929  L 243.921347 87.745988  L 246.728451 94.616316  L 250.096976 103.514827  L 257.956867 124.526175  L 260.76397 131.254527  L 263.009654 136.064019  L 264.693916 139.26261  L 266.378178 142.064267  L 268.062441 144.432465  L 269.746703 146.336331  L 270.869544 147.335097  L 271.992386 148.110541  L 273.115227 148.658166  L 274.238069 148.974799  L 275.360911 149.058603  L 276.483752 148.909093  L 277.606594 148.527135  L 278.729435 147.914944  L 279.852277 147.076069  L 280.975118 146.015373  L 282.659381 144.02221  L 284.343643 141.570064  L 286.027905 138.690902  L 287.712168 135.422259  L 289.957851 130.53252  L 292.764955 123.727552  L 296.133479 114.873248  L 304.554791 92.400703  L 307.361895 85.742928  L 309.607578 81.006496  L 311.29184 77.871299  L 312.976103 75.139496  L 314.660365 72.846702  L 316.344627 71.022806  L 317.467469 70.079378  L 318.59031 69.360518  L 319.713152 68.870395  L 320.835993 68.61185  L 321.958835 68.586382  L 323.081677 68.794138  L 324.204518 69.233914  L 325.32736 69.903161  L 326.450201 70.797998  L 327.573043 71.913238  L 329.257305 73.984868  L 330.941567 76.51056  L 332.62583 79.457385  L 334.310092 82.786929  L 336.555775 87.745988  L 339.362879 94.616316  L 342.731404 103.514827  L 350.591295 124.526175  L 353.398398 131.254527  L 355.644082 136.064019  L 357.328344 139.26261  L 359.012606 142.064267  L 360.696868 144.432465  L 362.381131 146.336331  L 363.503972 147.335097  L 364.626814 148.110541  L 365.749655 148.658166  L 366.872497 148.974799  L 367.995339 149.058603  L 369.11818 148.909093  L 370.241022 148.527135  L 371.363863 147.914944  L 372.486705 147.076069  L 373.609546 146.015373  L 375.293809 144.02221  L 376.978071 141.570064  L 378.662333 138.690902  L 380.346596 135.422259  L 382.592279 130.53252  L 385.399383 123.727552  L 388.767907 114.873248  L 397.189219 92.400703  L 399.996323 85.742928  L 402.242006 81.006496  L 403.926268 77.871299  L 405.610531 75.139496  L 407.294793 72.846702  L 408.979055 71.022806  L 410.101897 70.079378  L 411.224738 69.360518  L 412.34758 68.870395  L 413.470421 68.61185  L 414.593263 68.586382  L 415.716104 68.794138  L 416.838946 69.233914  L 417.961788 69.903161  L 419.084629 70.797998  L 420.207471 71.913238  L 421.891733 73.984868  L 423.575995 76.51056  L 425.260258 79.457385  L 426.94452 82.786929  L 426.94452 82.786929  " clip-path="url(#step-encounter-pc21553939e)" fill="none" stroke-dasharray="8.25,3.3" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.65" />
+   </g>
+   <g id="step-encounter-patch_6">
+    <path d="M 241.675664 157.110156  L 241.675664 60.519314  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="step-encounter-patch_7">
+    <path d="M 241.675664 157.110156  L 426.94452 157.110156  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="step-encounter-text_6">
+
+    <g transform="translate(241.675664 56.519314) scale(0.11 -0.11)" fill="#1c1c1c" class="labels">
+     <defs>
+      <path id="step-encounter-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#step-encounter-LinLibertineOI-74" transform="translate(0 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-2f" transform="translate(30.699997 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineOI-68" transform="translate(62.999985 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-72" transform="translate(114.899979 -12.96875) scale(0.7)" />
+     <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(140.939977 -12.96875) scale(0.7)" />
+     <use xlink:href="#step-encounter-LinLibertineO-73" transform="translate(172.229974 -12.96875) scale(0.7)" />
+     <use xlink:href="#step-encounter-LinLibertineO-3d" transform="translate(217.385274 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(288.045256 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(334.545241 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-33" transform="translate(356.545226 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-33" transform="translate(403.04521 0.203125)" />
+    </g>
+   </g>
+  </g>
+  <g id="step-encounter-axes_3">
+   <g id="step-encounter-patch_8">
+    <path d="M 35.016328 274.379135  L 220.285184 274.379135  L 220.285184 177.788293  L 35.016328 177.788293  L 35.016328 274.379135  z " fill="none" />
+   </g>
+   <g id="step-encounter-matplotlib.axis_5">
+    <g id="step-encounter-xtick_11">
+     <g id="step-encounter-line2d_23">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="35.016328" y="274.379135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_7">
+
+      <g transform="translate(27.321328 287.509838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#step-encounter-LinLibertineO-30" />
+       <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_12">
+     <g id="step-encounter-line2d_24">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="81.333542" y="274.379135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_8">
+
+      <g transform="translate(73.638542 287.509838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <defs>
+        <path id="step-encounter-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+        <path id="step-encounter-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#step-encounter-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#step-encounter-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_13">
+     <g id="step-encounter-line2d_25">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="127.650756" y="274.379135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_9">
+
+      <g transform="translate(119.955756 287.509838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#step-encounter-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_14">
+     <g id="step-encounter-line2d_26">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="173.96797" y="274.379135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_10">
+
+      <g transform="translate(166.27297 287.509838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <defs>
+        <path id="step-encounter-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#step-encounter-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#step-encounter-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_15">
+     <g id="step-encounter-line2d_27">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="220.285184" y="274.379135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_11">
+
+      <g transform="translate(212.590184 287.509838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#step-encounter-LinLibertineO-31" />
+       <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-text_12">
+
+     <g transform="translate(101.873256 301.062104) scale(0.105 -0.105)" fill="#1c1c1c" class="labels">
+      <defs>
+       <path id="step-encounter-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineOI-78" d="M 1376 1978  L 1600 1344  L 1005 467  C 934 365 870 346 826 346  C 774 346 704 358 653 384  C 595 410 531 422 467 422  C 326 422 224 320 224 179  C 224 13 448 -64 595 -64  C 813 -64 966 32 1248 435  L 1690 1069  L 1939 294  C 2016 38 2086 -64 2304 -64  C 2528 -64 2810 58 3008 390  C 2982 448 2925 499 2854 512  C 2688 301 2605 250 2534 250  C 2477 250 2432 326 2381 486  L 2035 1517  L 2522 2234  C 2618 2381 2778 2406 2822 2406  C 2874 2406 2957 2387 3014 2342  C 3059 2304 3162 2278 3226 2278  C 3315 2278 3430 2406 3430 2554  C 3430 2714 3258 2810 3110 2810  C 2790 2810 2579 2694 2266 2246  L 1946 1786  L 1766 2349  C 1658 2682 1587 2810 1427 2810  C 1274 2810 806 2541 582 2374  C 589 2304 614 2227 666 2176  C 742 2214 954 2317 1082 2317  C 1165 2317 1229 2298 1261 2246  C 1293 2195 1331 2086 1376 1978  z " transform="scale(0.015625)" />
+       <path id="step-encounter-LinLibertineOI-4c" d="M 749 486  C 710 307 608 211 352 192  L 154 173  C 128 147 115 45 141 -13  C 429 -6 659 0 909 0  L 2208 0  C 2374 0 2938 -13 2938 -13  C 3034 346 3174 710 3309 1043  C 3270 1075 3187 1101 3130 1088  C 2950 691 2656 250 2189 250  L 1485 250  C 1331 250 1242 333 1242 480  C 1242 506 1248 538 1254 570  L 1856 3642  C 1888 3821 1990 3910 2253 3936  L 2451 3955  C 2477 3981 2490 4083 2464 4141  C 2176 4134 1946 4128 1696 4128  C 1453 4128 1165 4134 883 4141  C 864 4115 845 3987 864 3955  L 1082 3936  C 1325 3910 1395 3827 1363 3642  L 749 486  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#step-encounter-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineOI-78" transform="translate(358.899918 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-2f" transform="translate(406.399902 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineOI-4c" transform="translate(438.69989 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="step-encounter-matplotlib.axis_6">
+    <g id="step-encounter-ytick_7">
+     <g id="step-encounter-line2d_28">
+      <g>
+       <use xlink:href="#step-encounter-m0dce491828" x="35.016328" y="266.329898" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_13">
+
+      <g transform="translate(18.826328 269.64525) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#step-encounter-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#step-encounter-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-ytick_8">
+     <g id="step-encounter-line2d_29">
+      <g>
+       <use xlink:href="#step-encounter-m0dce491828" x="35.016328" y="226.083714" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_14">
+
+      <g transform="translate(24.051328 229.399065) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#step-encounter-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-ytick_9">
+     <g id="step-encounter-line2d_30">
+      <g>
+       <use xlink:href="#step-encounter-m0dce491828" x="35.016328" y="185.837529" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_15">
+
+      <g transform="translate(24.051328 189.152881) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#step-encounter-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-text_16">
+
+     <g transform="translate(12.368672 271.734104) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c" class="labels">
+      <use xlink:href="#step-encounter-LinLibertineO-4e" />
+      <use xlink:href="#step-encounter-LinLibertineO-6f" transform="translate(69.899994 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-72" transform="translate(120.299988 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6d" transform="translate(157.499985 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-61" transform="translate(236.499969 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6c" transform="translate(282.199966 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-69" transform="translate(308.59996 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-73" transform="translate(335.699951 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(374.699936 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-64" transform="translate(419.399933 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-20" transform="translate(469.999924 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(494.999908 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6c" transform="translate(539.699905 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(566.099899 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-76" transform="translate(610.799896 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-61" transform="translate(660.499893 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-74" transform="translate(706.19989 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-69" transform="translate(737.799881 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6f" transform="translate(764.899872 0)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6e" transform="translate(815.299866 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="step-encounter-line2d_31">
+    <path d="M 35.016328 226.083714  L 220.285184 226.083714  " clip-path="url(#step-encounter-pad918cdc97)" fill="none" stroke-dasharray="0.7,1.155" stroke-dashoffset="0" stroke="#5c6670" stroke-width="0.7" class="axes" />
+   </g>
+   <g id="step-encounter-line2d_32">
+    <path d="M 35.016328 212.513206  L 39.507694 206.921339  L 43.43764 202.388266  L 46.806164 198.834438  L 50.174689 195.635846  L 52.981793 193.271949  L 55.788897 191.205201  L 58.596001 189.454317  L 60.841684 188.291789  L 63.087367 187.34836  L 65.33305 186.6295  L 67.578733 186.139376  L 69.824416 185.88083  L 72.070099 185.85536  L 74.315782 186.063116  L 76.561466 186.502891  L 78.807149 187.172137  L 81.052832 188.066973  L 83.298515 189.182212  L 85.544198 190.511388  L 88.351302 192.461853  L 91.158406 194.716802  L 93.96551 197.255815  L 97.334034 200.645051  L 100.702559 204.365919  L 104.632504 209.061152  L 109.123871 214.791732  L 115.299499 223.070036  L 126.527915 238.201912  L 131.019281 243.884817  L 134.949226 248.523496  L 138.317751 252.185652  L 141.686275 255.50753  L 144.493379 257.984437  L 147.300483 260.172445  L 150.107587 262.051741  L 152.35327 263.32137  L 154.598953 264.375112  L 156.844636 265.20686  L 159.09032 265.811791  L 161.336003 266.186397  L 163.581686 266.328508  L 165.827369 266.237299  L 168.073052 265.913299  L 170.318735 265.358386  L 172.564418 264.575777  L 174.810101 263.570011  L 177.055784 262.346917  L 179.862888 260.523352  L 182.669992 258.387896  L 185.477096 255.959889  L 188.2842 253.261318  L 191.652725 249.700459  L 195.021249 245.83172  L 198.951195 240.996542  L 204.003982 234.403782  L 212.986714 222.209653  L 219.723763 213.237032  L 220.285184 212.513206  L 220.285184 212.513206  " clip-path="url(#step-encounter-pad918cdc97)" fill="none" stroke="#17365d" stroke-width="1.65" stroke-linecap="square" class="curve" />
+   </g>
+   <g id="step-encounter-line2d_33">
+    <path d="M 35.016328 232.664754  L 38.384853 241.48666  L 41.191957 248.245057  L 43.43764 253.085896  L 45.121902 256.311796  L 46.806164 259.143628  L 48.490427 261.544473  L 50.174689 263.483033  L 51.297531 264.505842  L 52.420372 265.305899  L 53.543214 265.878564  L 54.666055 266.220518  L 55.788897 266.329779  L 56.911738 266.205712  L 58.03458 265.849037  L 59.157421 265.261823  L 60.280263 264.447472  L 61.403105 263.410707  L 63.087367 261.452025  L 64.771629 259.032263  L 66.455892 256.182966  L 68.140154 252.94128  L 70.385837 248.082358  L 72.63152 242.714026  L 76.000045 233.980836  L 85.544198 208.583209  L 87.789881 203.286777  L 90.035564 198.518241  L 91.719826 195.35523  L 93.404089 192.592812  L 95.088351 190.266999  L 96.772613 188.408112  L 97.895455 187.440485  L 99.018297 186.696892  L 100.141138 186.181645  L 101.26398 185.897731  L 102.386821 185.846796  L 103.509663 186.029135  L 104.632504 186.443691  L 105.755346 187.088061  L 106.878187 187.958508  L 108.001029 189.049987  L 109.685291 191.087456  L 111.369554 193.581155  L 113.053816 196.498574  L 114.738078 199.801681  L 116.983761 204.7307  L 119.790865 211.572802  L 123.15939 220.452411  L 131.019281 241.48666  L 133.826385 248.245057  L 136.072068 253.085896  L 137.75633 256.311796  L 139.440592 259.143628  L 141.124855 261.544473  L 142.809117 263.483033  L 143.931959 264.505842  L 145.0548 265.305899  L 146.177642 265.878564  L 147.300483 266.220518  L 148.423325 266.329779  L 149.546166 266.205712  L 150.669008 265.849037  L 151.791849 265.261823  L 152.914691 264.447472  L 154.037533 263.410707  L 155.721795 261.452025  L 157.406057 259.032263  L 159.09032 256.182966  L 160.774582 252.94128  L 163.020265 248.082358  L 165.265948 242.714026  L 168.634473 233.980836  L 178.178626 208.583209  L 180.424309 203.286777  L 182.669992 198.518241  L 184.354254 195.35523  L 186.038517 192.592812  L 187.722779 190.266999  L 189.407041 188.408112  L 190.529883 187.440485  L 191.652725 186.696892  L 192.775566 186.181645  L 193.898408 185.897731  L 195.021249 185.846796  L 196.144091 186.029135  L 197.266932 186.443691  L 198.389774 187.088061  L 199.512615 187.958508  L 200.635457 189.049987  L 202.319719 191.087456  L 204.003982 193.581155  L 205.688244 196.498574  L 207.372506 199.801681  L 209.618189 204.7307  L 212.425293 211.572802  L 215.793818 220.452411  L 220.285184 232.664754  L 220.285184 232.664754  " clip-path="url(#step-encounter-pad918cdc97)" fill="none" stroke-dasharray="8.25,3.3" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.65" />
+   </g>
+   <g id="step-encounter-patch_9">
+    <path d="M 35.016328 274.379135  L 35.016328 177.788293  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="step-encounter-patch_10">
+    <path d="M 35.016328 274.379135  L 220.285184 274.379135  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="step-encounter-text_17">
+
+    <g transform="translate(35.016328 173.788293) scale(0.11 -0.11)" fill="#1c1c1c" class="labels">
+     <defs>
+      <path id="step-encounter-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#step-encounter-LinLibertineOI-74" transform="translate(0 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-2f" transform="translate(30.699997 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineOI-68" transform="translate(62.999985 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-72" transform="translate(114.899979 -12.96875) scale(0.7)" />
+     <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(140.939977 -12.96875) scale(0.7)" />
+     <use xlink:href="#step-encounter-LinLibertineO-73" transform="translate(172.229974 -12.96875) scale(0.7)" />
+     <use xlink:href="#step-encounter-LinLibertineO-3d" transform="translate(217.385274 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(288.045256 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(334.545241 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-36" transform="translate(356.545226 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-37" transform="translate(403.04521 0.203125)" />
+    </g>
+   </g>
+  </g>
+  <g id="step-encounter-axes_4">
+   <g id="step-encounter-patch_11">
+    <path d="M 241.675664 274.379135  L 426.94452 274.379135  L 426.94452 177.788293  L 241.675664 177.788293  L 241.675664 274.379135  z " fill="none" />
+   </g>
+   <g id="step-encounter-matplotlib.axis_7">
+    <g id="step-encounter-xtick_16">
+     <g id="step-encounter-line2d_34">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="241.675664" y="274.379135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_18">
+
+      <g transform="translate(233.980664 287.509838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#step-encounter-LinLibertineO-30" />
+       <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_17">
+     <g id="step-encounter-line2d_35">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="287.992878" y="274.379135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_19">
+
+      <g transform="translate(280.297878 287.509838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#step-encounter-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#step-encounter-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_18">
+     <g id="step-encounter-line2d_36">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="334.310092" y="274.379135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_20">
+
+      <g transform="translate(326.615092 287.509838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#step-encounter-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_19">
+     <g id="step-encounter-line2d_37">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="380.627306" y="274.379135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_21">
+
+      <g transform="translate(372.932306 287.509838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#step-encounter-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#step-encounter-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-xtick_20">
+     <g id="step-encounter-line2d_38">
+      <g>
+       <use xlink:href="#step-encounter-m613b84b043" x="426.94452" y="274.379135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="step-encounter-text_22">
+
+      <g transform="translate(419.24952 287.509838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#step-encounter-LinLibertineO-31" />
+       <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-text_23">
+
+     <g transform="translate(308.532592 301.062104) scale(0.105 -0.105)" fill="#1c1c1c" class="labels">
+      <use xlink:href="#step-encounter-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineOI-78" transform="translate(358.899918 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineO-2f" transform="translate(406.399902 0.796875)" />
+      <use xlink:href="#step-encounter-LinLibertineOI-4c" transform="translate(438.69989 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="step-encounter-matplotlib.axis_8">
+    <g id="step-encounter-ytick_10">
+     <g id="step-encounter-line2d_39">
+      <g>
+       <use xlink:href="#step-encounter-m0dce491828" x="241.675664" y="266.329898" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-ytick_11">
+     <g id="step-encounter-line2d_40">
+      <g>
+       <use xlink:href="#step-encounter-m0dce491828" x="241.675664" y="226.083714" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+    <g id="step-encounter-ytick_12">
+     <g id="step-encounter-line2d_41">
+      <g>
+       <use xlink:href="#step-encounter-m0dce491828" x="241.675664" y="185.837529" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="step-encounter-line2d_42">
+    <path d="M 241.675664 226.083714  L 426.94452 226.083714  " clip-path="url(#step-encounter-pc5d2897a65)" fill="none" stroke-dasharray="0.7,1.155" stroke-dashoffset="0" stroke="#5c6670" stroke-width="0.7" class="axes" />
+   </g>
+   <g id="step-encounter-line2d_43">
+    <path d="M 241.675664 236.799493  L 248.412713 227.734432  L 258.518287 214.125109  L 263.009654 208.432766  L 266.939599 203.782966  L 270.308124 200.109306  L 273.676648 196.774263  L 276.483752 194.285238  L 279.290856 192.084184  L 282.09796 190.191036  L 284.343643 188.909828  L 286.589326 187.844137  L 288.835009 187.00014  L 291.080692 186.38273  L 293.326375 185.995487  L 295.572059 185.840657  L 297.817742 185.919136  L 300.063425 186.23047  L 302.309108 186.772854  L 304.554791 187.543144  L 306.800474 188.536872  L 309.046157 189.748279  L 311.853261 191.557832  L 314.660365 193.680057  L 317.467469 196.095734  L 320.274573 198.782987  L 323.643097 202.331745  L 327.011622 206.190146  L 330.941567 211.015669  L 335.994354 217.600079  L 344.977087 229.791267  L 351.714136 238.771783  L 356.205502 244.420078  L 360.135448 249.018271  L 363.503972 252.638709  L 366.872497 255.912962  L 369.679601 258.346115  L 372.486705 260.487095  L 375.293809 262.316513  L 377.539492 263.54449  L 379.785175 264.555287  L 382.030858 265.343045  L 384.276541 265.903197  L 386.522224 266.232494  L 388.767907 266.329029  L 391.01359 266.19224  L 393.259273 265.822922  L 395.504957 265.223215  L 397.75064 264.396596  L 399.996323 263.347858  L 402.242006 262.08308  L 405.04911 260.209589  L 407.856214 258.027048  L 410.663318 255.555224  L 413.470421 252.816501  L 416.838946 249.212807  L 420.768891 244.630928  L 425.260258 238.996686  L 426.94452 236.799493  L 426.94452 236.799493  " clip-path="url(#step-encounter-pc5d2897a65)" fill="none" stroke="#17365d" stroke-width="1.65" stroke-linecap="square" class="curve" />
+   </g>
+   <g id="step-encounter-line2d_44">
+    <path d="M 241.675664 260.62362  L 243.359926 262.753302  L 245.044189 264.40494  L 246.16703 265.229554  L 247.289872 265.827219  L 248.412713 266.19447  L 249.535555 266.329179  L 250.658396 266.230564  L 251.781238 265.899197  L 252.90408 265.336999  L 254.026921 264.54723  L 255.149763 263.534468  L 256.834025 261.610402  L 258.518287 259.223192  L 260.20255 256.403958  L 261.886812 253.189453  L 264.132495 248.361686  L 266.378178 243.01804  L 269.746703 234.308545  L 279.852277 207.512249  L 282.09796 202.30969  L 284.343643 197.657654  L 286.027905 194.595262  L 287.712168 191.94337  L 289.39643 189.736549  L 291.080692 188.00357  L 292.203534 187.122915  L 293.326375 186.468136  L 294.449217 186.043029  L 295.572059 185.850059  L 296.6949 185.890344  L 297.817742 186.16365  L 298.940583 186.668394  L 300.063425 187.401648  L 301.186266 188.359163  L 302.309108 189.535386  L 303.99337 191.694545  L 305.677632 194.30202  L 307.361895 197.323818  L 309.607578 201.928581  L 311.853261 207.092692  L 314.660365 214.151224  L 319.151731 226.229665  L 324.204518 239.745787  L 327.011622 246.663253  L 329.257305 251.672856  L 331.502988 256.089906  L 333.18725 258.951716  L 334.871513 261.385041  L 336.555775 263.358159  L 337.678617 264.40494  L 338.801458 265.229554  L 339.9243 265.827219  L 341.047141 266.19447  L 342.169983 266.329179  L 343.292824 266.230564  L 344.415666 265.899197  L 345.538508 265.336999  L 346.661349 264.54723  L 347.784191 263.534468  L 349.468453 261.610402  L 351.152715 259.223192  L 352.836978 256.403958  L 354.52124 253.189453  L 356.766923 248.361686  L 359.012606 243.01804  L 362.381131 234.308545  L 372.486705 207.512249  L 374.732388 202.30969  L 376.978071 197.657654  L 378.662333 194.595262  L 380.346596 191.94337  L 382.030858 189.736549  L 383.71512 188.00357  L 384.837962 187.122915  L 385.960803 186.468136  L 387.083645 186.043029  L 388.206486 185.850059  L 389.329328 185.890344  L 390.45217 186.16365  L 391.575011 186.668394  L 392.697853 187.401648  L 393.820694 188.359163  L 394.943536 189.535386  L 396.627798 191.694545  L 398.31206 194.30202  L 399.996323 197.323818  L 402.242006 201.928581  L 404.487689 207.092692  L 407.294793 214.151224  L 411.786159 226.229665  L 416.838946 239.745787  L 419.64605 246.663253  L 421.891733 251.672856  L 424.137416 256.089906  L 425.821678 258.951716  L 426.94452 260.62362  L 426.94452 260.62362  " clip-path="url(#step-encounter-pc5d2897a65)" fill="none" stroke-dasharray="8.25,3.3" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.65" />
+   </g>
+   <g id="step-encounter-patch_12">
+    <path d="M 241.675664 274.379135  L 241.675664 177.788293  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="step-encounter-patch_13">
+    <path d="M 241.675664 274.379135  L 426.94452 274.379135  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="step-encounter-text_24">
+
+    <g transform="translate(241.675664 173.788293) scale(0.11 -0.11)" fill="#1c1c1c" class="labels">
+     <use xlink:href="#step-encounter-LinLibertineOI-74" transform="translate(0 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-2f" transform="translate(30.699997 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineOI-68" transform="translate(62.999985 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-72" transform="translate(114.899979 -12.96875) scale(0.7)" />
+     <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(140.939977 -12.96875) scale(0.7)" />
+     <use xlink:href="#step-encounter-LinLibertineO-73" transform="translate(172.229974 -12.96875) scale(0.7)" />
+     <use xlink:href="#step-encounter-LinLibertineO-3d" transform="translate(217.385274 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-31" transform="translate(288.045256 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-2e" transform="translate(334.545241 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(356.545226 0.203125)" />
+     <use xlink:href="#step-encounter-LinLibertineO-30" transform="translate(403.04521 0.203125)" />
+    </g>
+   </g>
+  </g>
+  <g id="step-encounter-legend_1">
+   <g id="step-encounter-text_25">
+
+    <g transform="translate(11.875 19.552656) scale(0.11 -0.11)" fill="#1c1c1c" class="labels">
+     <defs>
+      <path id="step-encounter-LinLibertineO-4f" d="M 2118 3981  C 2963 3981 3648 3277 3648 1984  C 3648 838 3098 166 2368 166  C 1587 166 851 864 851 2093  C 851 3437 1485 3981 2118 3981  z M 4262 2106  C 4262 3430 3347 4211 2202 4211  C 960 4211 237 3219 237 1984  C 237 723 1152 -64 2240 -64  C 2944 -64 3514 237 3866 742  C 4122 1101 4262 1568 4262 2106  z " transform="scale(0.015625)" />
+      <path id="step-encounter-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#step-encounter-LinLibertineO-4f" />
+     <use xlink:href="#step-encounter-LinLibertineO-6e" transform="translate(70.199982 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(124.399979 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-20" transform="translate(169.099976 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-72" transform="translate(194.09996 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(231.299957 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-73" transform="translate(275.999954 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-6f" transform="translate(314.999939 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-6e" transform="translate(365.399933 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-61" transform="translate(419.59993 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-6e" transform="translate(465.299927 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-74" transform="translate(519.499924 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-20" transform="translate(551.099915 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-73" transform="translate(576.099899 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-74" transform="translate(615.099884 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(646.699875 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-70" transform="translate(691.399872 0)" />
+    </g>
+   </g>
+   <g id="step-encounter-line2d_45">
+    <path d="M 11.875 28.777344  L 23.275 28.777344  L 34.675 28.777344  " fill="none" stroke="#17365d" stroke-width="1.65" stroke-linecap="square" class="curve" />
+   </g>
+   <g id="step-encounter-text_26">
+
+    <g transform="translate(40.375 32.102344) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+     <defs>
+      <path id="step-encounter-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#step-encounter-LinLibertineO-43" />
+     <use xlink:href="#step-encounter-LinLibertineO-61" transform="translate(64.599991 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-72" transform="translate(110.299988 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-72" transform="translate(147.499985 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-69" transform="translate(184.699982 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(211.799973 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-72" transform="translate(256.499969 0)" />
+    </g>
+   </g>
+   <g id="step-encounter-line2d_46">
+    <path d="M 80.626797 28.777344  L 92.026797 28.777344  L 103.426797 28.777344  " fill="none" stroke-dasharray="8.25,3.3" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.65" />
+   </g>
+   <g id="step-encounter-text_27">
+
+    <g transform="translate(109.126797 32.102344) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+     <defs>
+      <path id="step-encounter-LinLibertineO-46" d="M 1811 2067  C 2355 2067 2374 1920 2394 1632  C 2432 1594 2566 1594 2605 1632  C 2598 1792 2592 1971 2592 2195  C 2592 2406 2598 2579 2605 2746  C 2566 2784 2432 2784 2394 2746  C 2374 2394 2355 2310 1811 2310  L 1216 2310  L 1216 3462  C 1216 3808 1293 3872 1574 3872  L 1862 3872  C 2541 3872 2701 3616 2842 3174  C 2918 3174 2989 3187 3040 3206  C 3002 3469 2906 4083 2899 4134  C 2893 4147 2886 4154 2874 4154  C 2758 4128 2733 4128 2573 4128  L 941 4128  C 736 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 339 -6 659 0 947 0  C 1235 0 1549 -6 1773 -13  C 1811 26 1811 160 1773 198  C 1325 218 1216 250 1216 781  L 1216 2067  L 1811 2067  z " transform="scale(0.015625)" />
+      <path id="step-encounter-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+      <path id="step-encounter-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+      <path id="step-encounter-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#step-encounter-LinLibertineO-46" />
+     <use xlink:href="#step-encounter-LinLibertineO-61" transform="translate(48.499985 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-73" transform="translate(94.199982 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-74" transform="translate(133.199966 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-20" transform="translate(164.799957 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-64" transform="translate(189.799942 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-69" transform="translate(240.399933 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-73" transform="translate(267.499924 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-74" transform="translate(306.499908 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-75" transform="translate(338.099899 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-72" transform="translate(391.19989 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-62" transform="translate(428.399887 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-61" transform="translate(477.699875 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-6e" transform="translate(523.399872 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-63" transform="translate(577.599869 0)" />
+     <use xlink:href="#step-encounter-LinLibertineO-65" transform="translate(620.399857 0)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="step-encounter-p93829669d8">
+   <rect x="35.016328" y="60.519314" width="185.268856" height="96.590843" />
+  </clipPath>
+  <clipPath id="step-encounter-pc21553939e">
+   <rect x="241.675664" y="60.519314" width="185.268856" height="96.590843" />
+  </clipPath>
+  <clipPath id="step-encounter-pad918cdc97">
+   <rect x="35.016328" y="177.788293" width="185.268856" height="96.590842" />
+  </clipPath>
+  <clipPath id="step-encounter-pc5d2897a65">
+   <rect x="241.675664" y="177.788293" width="185.268856" height="96.590842" />
+  </clipPath>
+ </defs>
+</svg>

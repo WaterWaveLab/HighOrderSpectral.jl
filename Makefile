@@ -22,3 +22,4 @@ measure:
 	$(JULIA) --startup-file=no --project=. docs/measure.jl
 figures:
 	$(PYTHON) -B docs/plots/draw.py
+	$(JULIA) --startup-file=no --project=. docs/plots/tutorials.jl $(PYTHON) -B docs/plots/tutorials.py

@@ -2,6 +2,10 @@
 
 # Changelog
 
+## Version 0.1.1
+
+All four worked tutorials (`tutorial-stokes`, `tutorial-zakharov-order`, `tutorial-time-integrators`, and `tutorial-random-sea`) now ship eight new static SVG illustrations (`train-profile`, `train-momentum`, `order-input`, `order-error`, `step-train`, `step-growth`, `sea-spreading`, and `sea-restart`) and four simulation-based wave animations (`train-motion`, `order-motion`, `step-encounter`, and `sea-passage`) delivered as looping GIFs for the online pages paired with four-panel static key-frame SVG montages in the Typst manual.
+
 ## Version 0.1.0
 
 The first release evolves periodic surface elevation and potential on a line or a rectangle at finite or infinite depth. The [catalogue](docs/src/models.md) distinguishes the linear and cubic cases of the consistent equations of West and coauthors (1987), the general consistent rule and the velocity-only rule of Dommermuth and Yue (1987). The [bibliography](docs/refs.bib) accompanies the mathematical derivations.

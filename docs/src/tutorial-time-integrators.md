@@ -7,9 +7,11 @@ Run all five parts in order in one Julia session. See [step-resonance](@manual) 
 
 ## Locate a collision
 
-Use the deep-water order-two train with unit gravity and fundamental wavenumber. The second harmonic in the moving frame has fast angular frequency `2+√2`. One turn gives a candidate dangerous step.
+Use the deep-water order-two train with unit gravity and fundamental wavenumber. The bound second harmonic travels with the carrier. A free disturbance at the same wavenumber can travel left. In the carrier frame its small-amplitude angular frequency is `2+√2`. One turn gives the candidate resonant step `h_res`.
 
 [tut_time_integrators-1](@example)
+
+[The five nodes resolve both components of the train. The carrier amplitude `e` and the bound harmonic amplitude `B` in the step calculation require different vertical scales.](@drawing:step-train)
 
 ## Compare ordinary steps
 
@@ -23,11 +25,17 @@ Use a five-node strict band. Differentiate the complete numerical step and frame
 
 [tut_time_integrators-3](@example)
 
+To see what happens inside one resonant step, take 384 small steps. Subtract runs with opposite perturbations to isolate the fast second harmonic.
+
+[The carrier moves right and the fast disturbance moves left. Each curve has unit initial amplitude. Their crests nearly coincide again after one resonant step.](@animation:step-encounter)
+
 ## Move away from the collision
 
 Repeat at one thirty-second of the linear period. The same matrices now pass the stated bound. This is a specific detuning test. A different carrier or longer horizon needs another check.
 
 [tut_time_integrators-4](@example)
+
+[All three maps amplify a disturbance at resonance. With the shorter step the excess of the spectral radius over one is too small to see on this scale.](@drawing:step-growth)
 
 ## Ask what relaxation fixes
 

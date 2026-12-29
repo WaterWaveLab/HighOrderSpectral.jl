@@ -16,11 +16,16 @@ def curve(ax, i, x, y, label, every=1):
     ax.plot(x, y, label=label, **hs.series(i), markersize=4, markevery=every,
             linewidth=1.35, markeredgewidth=1)
 
+def check_layout(fig, key):
+    alerts = hs.check_overlaps(fig)
+    if alerts:
+        raise ValueError(f"{key}: " + ", ".join(alerts))
+
+
 def save(fig, key, title, description):
     # Keep presentation attributes, local paths and embedded field data only.
     fig.canvas.draw()
-    for alert in hs.check_overlaps(fig):
-        print(key,alert)
+    check_layout(fig, key)
     stream = io.BytesIO()
     fig.savefig(stream, format='svg', dpi=200, transparent=True,
                 bbox_inches='tight', pad_inches=.07)
