@@ -28,7 +28,7 @@ end
     stokes_wave(problem; steepness, mode=1, center=0, nodes=nothing,
                 tol=nothing, maxiter=4000, max_nodes=65536, quadrature=0)
 
-Return the state, speed, Bernoulli constant and resolution diagnostics for a right-going gravity wave of height
+Return the `state`, `speed`, Bernoulli constant `bernoulli` and resolution diagnostics for a right-going gravity wave of height
 `H_w = 2 steepness/k` at `k = 2π mode/Lx`. The crest is at `center`. A
 rectangular domain carries the same wave on each transverse line. The wave
 has zero Eulerian current and zero mean elevation. The moving-frame constant

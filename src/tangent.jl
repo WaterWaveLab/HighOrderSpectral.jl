@@ -128,7 +128,7 @@ function _jacobian!(out,p,u,v)
             dU[1] .+= dU[i]
         end
         @. de += (1+S)*dU[1] + dS*U[1]
-        @. dp += (1+S)*U[1]*dU[1] + dS*U[1]^2/2
+        @. dp += (1+S)*U[1]*dU[1] + dS*U[1]*U[1]/2
     end
     project_field!(out.eta,op,de)
     project_field!(out.psi,op,dp)

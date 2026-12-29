@@ -138,11 +138,12 @@ end
 Preallocate FFT plans, exact dealiasing workspaces, and flat vertical
 multipliers for one HOS water-wave simulation.
 
-Keywords: `order` (`M >= 1`, default `3`), `depth` (`h > 0` or `Inf`, default
-`Inf`), `gravity` (finite positive `g`, default exact `981//100 = 9.81`), and
-`truncation` (`West()`, default consistent Hamiltonian truncation, or
-`DommermuthYue()`, velocity-only truncation). Any mutually consistent system of
-length and time units works identically.
+Keywords: `order` (`M ⩾ 1`, default `3`), `depth` (`d > 0` or `Inf`, default
+`Inf`), `gravity` (finite positive `g`, default exact `981//100 = 9.81`),
+`density` (finite positive `ρ`, default `1`), and `truncation` (`West()`,
+default consistent Hamiltonian truncation, or `DommermuthYue()`, velocity-only
+truncation). Any mutually consistent system of length and time units works
+identically.
 
 Concurrency: `HOSProblem` owns mutable scratch buffers and rejects concurrent
 calls from multiple tasks or threads; construct a separate `HOSProblem` for

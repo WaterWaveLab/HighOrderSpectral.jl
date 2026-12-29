@@ -171,7 +171,7 @@ function normal_velocity(p::HOSProblem{T,D},u::WaveState{T,D}) where {T,D}
     metric = ones(T,size(f))
     for k in p.base.grad
         slope = physical!(similar(f),p,im .* k .* u.eta)
-        @. metric += slope^2
+        @. metric += slope * slope
     end
     @. f /= sqrt(metric)
     f

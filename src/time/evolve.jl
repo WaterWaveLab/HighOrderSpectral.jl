@@ -172,7 +172,7 @@ end
             rtol=1e-6, atol=nothing, Ta=nothing, ramp_power=2, epoch=0, kwargs...)
     evolve!(state, problem, restart; kwargs...)
 
-Advance the wave over a duration or a pair of absolute times, or resume a matching accepted endpoint. Return a WaveTimeSteppers evolution with times, samples, step statistics and restart data. Positive time advances the solution. The default adaptive PI controller uses the peak period P, first step P/32, maximum P/16 and `default_tolerances`. Relaxation reserves a factor 1.1 in the step cap. Pass `step` for fixed time increments, `saveat` for sample times or `Ta` for nonlinear adjustment. A scalar absolute tolerance is in elevation units. A pair sets elevation and potential floors independently.
+Advance the wave over a duration or a pair of absolute times, or resume a matching accepted endpoint. Return a WaveTimeSteppers evolution with times, samples, step statistics and restart data. Positive time advances the solution. The default adaptive PI controller uses the peak period P, first step P/32, maximum P/16 and `default_tolerances`. Relaxation reserves a factor 1.1 in the step cap. Pass `step` for fixed time increments, `saveat` for sample times, `stop_after` to pause after a count of accepted steps for checkpoint continuation, or `Ta` for nonlinear adjustment. A scalar absolute tolerance is in elevation units. A pair sets elevation and potential floors independently.
 
 Use independent problems for concurrent calls. The optional nonlinear adjustment follows [Dommermuth (2000)](@cite:Dommermuth2000).
 

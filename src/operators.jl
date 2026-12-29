@@ -88,7 +88,7 @@ end
 Write the M flat-plane potential traces, one normalized spectrum per degree,
 to caller-owned arrays of size `velocity_grid(problem).spectral_size`.
 Each trace extends harmonically from height zero with the mode factors of
-Dommermuth1987, Eqs. (2.11) and (2.12). The arrays retain all signed modes
+[Dommermuth and Yue (1987)](@cite:Dommermuth1987), Eqs. (2.11) and (2.12). The arrays retain all signed modes
 needed to evaluate this extension repeatedly.
 
 The coefficients have potential units, length squared per time. Their sum is the flat-plane potential used in the HOSM export. Use independent problems for concurrent calls. The vertical expansion follows [Dommermuth and Yue (1987)](@cite:Dommermuth1987).
@@ -142,10 +142,10 @@ function gradients!(p, need_slope)
     for a in eachindex(w.p)
         k = p.symbols.grad[a]
         b = derivative_values!(w.p[a], p, w.psi, k)
-        @. w.p2 += b^2
+        @. w.p2 += b * b
         if need_slope
             s = derivative_values!(w.field, p, w.eta, k)
-            @. w.slope2 += s^2
+            @. w.slope2 += s * s
             @. w.cross += s * b
         end
     end
@@ -239,7 +239,7 @@ function velocity_sum!(p, u)
         fill!(w.slope2, 0)
         for k in p.symbols.grad
             slope = derivative_values!(w.field, p, w.eta, k)
-            @. w.slope2 += slope^2
+            @. w.slope2 += slope * slope
         end
     end
     top_speed!(p)
@@ -374,7 +374,7 @@ function dy_rates!(du, p)
     # rate can differ from zero. The flat linear flux is added spectrally.
     @. w.field = w.moment + w.slope2 * (u + w.moment) - w.cross
     project_field!(du.eta, p, w.field)
-    @. w.field = ((1 + w.slope2) * (u + w.moment)^2 - w.p2) / 2
+    @. w.field = ((1 + w.slope2) * (u + w.moment) * (u + w.moment) - w.p2) / 2
     project_field!(du.psi, p, w.field)
 end
 
