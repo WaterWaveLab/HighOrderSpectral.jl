@@ -1,0 +1,5 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+method,grid_size,size_convention,kh,epsilon,phase_speed,crest,crest_u
+Babenko,32768,conformal_nodes,Inf,0.44,1.0925871688966404,0.5900917270956549,0.9761257270108786
+Babenko,65536,conformal_nodes,Inf,0.44,1.092587168896619,0.5900917270956219,0.9761257270095665
+SSGW,32768,positive_modes,Inf,0.44,1.0925871688965794,0.59009172709541102,0.97612572700843758

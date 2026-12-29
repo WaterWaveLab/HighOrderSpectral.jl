@@ -1,0 +1,58 @@
+[
+  {
+    "key": "hos-linear",
+    "name": "Linear surface gravity waves",
+    "equation": "\\begin{aligned} \\eta_t &= G\\psi,\\quad \\psi_t = -g\\eta \\\\ \\omega^2 &= g k \\tanh(kd) \\end{aligned}",
+    "symbols": [["η", "Surface elevation above still water", "m"], ["ψ", "Velocity potential evaluated on the surface", "m²/s"], ["x", "Horizontal position on the periodic line or rectangle", "m"], ["t", "Time", "s"], ["g", "Gravitational acceleration", "m/s²"], ["d", "Still-water depth", "m"], ["G", "Flat Dirichlet–Neumann operator", "1/m"], ["k", "Magnitude of the horizontal wavevector", "rad/m"], ["ω", "Angular frequency", "rad/s"]],
+    "describes": "The Fourier multiplier of G is k tanh(kd), with deep limit k and zero mean mode. The two rates retain only linear terms.",
+    "assumes": "The fluid is incompressible, inviscid and irrotational. A single periodic graph lies over a flat bed at positive depth or over deep water. Gravity acts alone. Amplitudes and slopes are small.",
+    "suits": "Choose linear waves to check phase speed and propagation direction.",
+    "conserves": "The spatial equations preserve volume, quadratic energy and momentum on a strict Fourier band.",
+    "solutions": "Each nonzero plane mode propagates at phase speed ω/k. Superpositions remain exact solutions.",
+    "source": "See [Dean1991](@cite), pp. 62 to 64, for linear theory and [Craik2004](@cite) for the history of these waves.",
+    "use": "Run `p = HOSProblem(PeriodicDomain(65, 2pi); order=1, truncation=West(), depth=2.0, gravity=9.81)`. Set `depth=Inf` for deep water.",
+    "covers": ["west1-finite", "west1-deep"]
+  },
+  {
+    "key": "hos-cubic-zakharov",
+    "name": "Physical-space cubic Zakharov equations",
+    "equation": "\\begin{aligned} u &= G\\psi,\\quad v = G(\\eta u) \\\\ \\eta_t &= u - \\nabla\\cdot(\\eta\\nabla\\psi) - v \\\\ &+ \\frac{1}{2}\\Delta(\\eta^2 u) + G(\\eta v) \\\\ &+ \\frac{1}{2}G(\\eta^2\\Delta\\psi) \\\\ \\psi_t &= -g\\eta + \\frac{1}{2}(u^2 - |\\nabla\\psi|^2) \\\\ &- u(\\eta\\Delta\\psi + v) \\end{aligned}",
+    "symbols": [["η", "Surface elevation above still water", "m"], ["ψ", "Velocity potential evaluated on the surface", "m²/s"], ["x", "Horizontal position on the periodic line or rectangle", "m"], ["t", "Time", "s"], ["g", "Gravitational acceleration", "m/s²"], ["d", "Still-water depth", "m"], ["G", "Flat Dirichlet–Neumann operator", "1/m"], ["k", "Magnitude of the horizontal wavevector", "rad/m"], ["u", "Linear vertical velocity", "m/s"], ["v", "Flat operator applied to η times u", "m/s"], ["Δ", "Horizontal Laplacian", "1/m²"], ["∇", "Horizontal gradient", "1/m"]],
+    "describes": "The Fourier multiplier of G is k tanh(kd), with deep limit k and zero mean mode. The elevation and surface potential evolve under a quartic Hamiltonian. The horizontal gradient acts on all factors inside its parentheses.",
+    "assumes": "The fluid is incompressible, inviscid and irrotational. A single periodic graph lies over a flat bed at positive depth or over deep water. Gravity acts alone. Keep all terms through cubic degree in both rates. Project after forming the products.",
+    "suits": "Choose this system to study weakly nonlinear interactions in physical surface variables.",
+    "conserves": "The unforced Galerkin equations conserve volume and the quartic Hamiltonian. They conserve momentum along each translation-invariant axis.",
+    "solutions": "A flat surface at rest is exact. A projected nonlinear Stokes train supplies a comparison with the full water-wave problem.",
+    "source": "The canonical variables come from [Zakharov1968](@cite). The cubic truncation of [West1987](@cite) gives these rates. See [Clamond2024](@cite), Appendix B, p. 115, Eqs. B.2 to B.4, the deep-water conservative terms of [Dyachenko2003](@cite), Eqs. (5) and (6), and [Korotkevich2008](@cite), Eq. (4), without forcing or damping. The reduced amplitudes in [Krasitskii1994](@cite) use a different change of variables.",
+    "use": "Run `p = HOSProblem(PeriodicDomain(65, 2pi); order=3, truncation=West(), depth=2.0, gravity=9.81)`. Set `depth=Inf` for deep water.",
+    "covers": ["west3-finite", "west3-deep"]
+  },
+  {
+    "key": "hos-west",
+    "name": "Higher-order Hamiltonian HOS equations of West and coauthors",
+    "equation": "\\begin{aligned} s &= |\\nabla\\eta|^2 \\\\ \\eta_t &= T_M[(1+s)W - \\nabla\\eta\\cdot\\nabla\\psi] \\\\ \\psi_t &= -g\\eta + \\frac{1}{2}T_M[(1+s)W^2 - |\\nabla\\psi|^2] \\end{aligned}",
+    "symbols": [["η", "Surface elevation above still water", "m"], ["ψ", "Velocity potential evaluated on the surface", "m²/s"], ["x", "Horizontal position on the periodic line or rectangle", "m"], ["t", "Time", "s"], ["g", "Gravitational acceleration", "m/s²"], ["d", "Still-water depth", "m"], ["M", "Order in the joint amplitude expansion", "1"], ["W", "Truncated vertical velocity on the surface", "m/s"], ["s", "Squared horizontal slope of the surface", "1"], ["∇", "Horizontal gradient", "1/m"], ["T_M", "Retain all joint degrees through M in the complete expression", "1"]],
+    "describes": "The function W sums the vertical surface velocity through total degree M in elevation and potential. Obtain each flat trace by cancelling the lower traces evaluated on the graph, then evaluate the vertical derivative on that graph to the same degree.",
+    "assumes": "The fluid is incompressible, inviscid and irrotational. A single periodic graph lies over a flat bed at positive depth or over deep water. Gravity acts alone. Apply the degree cutoff to both rates before the final Fourier projection. Keep a positive water column and test convergence in order and spatial resolution.",
+    "suits": "Choose order four or higher to resolve corrections beyond cubic order. The same formula at order two gives the quadratic comparison.",
+    "conserves": "The unforced Galerkin equations preserve volume and the Hamiltonian through degree M + 1. Momentum is conserved along each translation-invariant axis. Time stepping adds its own errors.",
+    "solutions": "A flat surface at rest is exact. Use projected steady waves to measure truncation error.",
+    "source": "See [West1987](@cite), Eqs. (11) to (14), [Milder1990](@cite), p. 251, for the Hamiltonian construction, and [Schaffer2008](@cite), p. 291, Eqs. (4.1) to (4.3), for the product cutoffs.",
+    "use": "Run `p = HOSProblem(PeriodicDomain(65, 2pi); order=5, truncation=West(), depth=2.0, gravity=9.81)`. Set `depth=Inf` for deep water.",
+    "covers": ["west2-finite", "west2-deep", "west4plus-finite", "west4plus-deep"]
+  },
+  {
+    "key": "hos-dommermuth-yue",
+    "name": "Velocity-only HOS truncation of Dommermuth and Yue",
+    "equation": "\\begin{aligned} s &= |\\nabla\\eta|^2 \\\\ \\eta_t &= (1+s)W - \\nabla\\eta\\cdot\\nabla\\psi \\\\ \\psi_t &= -g\\eta + \\frac{1}{2}[(1+s)W^2 - |\\nabla\\psi|^2] \\end{aligned}",
+    "symbols": [["η", "Surface elevation above still water", "m"], ["ψ", "Velocity potential evaluated on the surface", "m²/s"], ["x", "Horizontal position on the periodic line or rectangle", "m"], ["t", "Time", "s"], ["g", "Gravitational acceleration", "m/s²"], ["d", "Still-water depth", "m"], ["M", "Order in the joint amplitude expansion", "1"], ["W", "Truncated vertical velocity on the surface", "m/s"], ["s", "Squared horizontal slope of the surface", "1"], ["∇", "Horizontal gradient", "1/m"]],
+    "describes": "The function W sums the vertical surface velocity through total degree M in elevation and potential. Obtain each flat trace by cancelling the lower traces evaluated on the graph, then evaluate the vertical derivative on that graph to the same degree.",
+    "assumes": "The fluid is incompressible, inviscid and irrotational. A single periodic graph lies over a flat bed at positive depth or over deep water. Gravity acts alone. Truncate only W at positive order M. Retain every outer product before projecting to the output band.",
+    "suits": "Choose this truncation for comparison with calculations that keep the outer products even at order one.",
+    "conserves": "Volume can drift at every order. The Hamiltonian and momentum of the consistent truncation have no general conservation guarantee here.",
+    "solutions": "A flat surface at rest is exact. A cosine elevation paired with the harmonic of index M of the potential tests the mean flux in deep water.",
+    "source": "See [Dommermuth1987](@cite), pp. 269 to 271, Eqs. (2.2) to (2.8) and (2.12), and the comparison in [Schaffer2008](@cite), p. 291.",
+    "use": "Run `p = HOSProblem(PeriodicDomain(65, 2pi); order=3, truncation=DommermuthYue(), depth=2.0, gravity=9.81)`. Set `depth=Inf` for deep water.",
+    "covers": ["dy-finite", "dy-deep"]
+  }
+]

@@ -1,0 +1,592 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 298.47976" role="img" aria-label="Upper curves share one length scale. Lower curves subtract the initial pulse after a transit." stroke-linejoin="round" stroke-linecap="butt">
+ <title>Repetition of a solitary pulse</title><desc>Upper curves share one length scale. Lower curves subtract the initial pulse after a transit.</desc><defs>
+  </defs>
+ <g id="solitary-transit-figure_1">
+  <g id="solitary-transit-patch_1">
+   <path d="M 0 298.47976  L 439.67952 298.47976  L 439.67952 0  L 0 0  L 0 298.47976  z " fill="none" />
+  </g>
+  <g id="solitary-transit-axes_1">
+   <g id="solitary-transit-patch_2">
+    <path d="M 46.445 134.829336  L 434.63952 134.829336  L 434.63952 26.714314  L 46.445 26.714314  L 46.445 134.829336  z " fill="none" />
+   </g>
+   <g id="solitary-transit-matplotlib.axis_1">
+    <g id="solitary-transit-xtick_1">
+     <g id="solitary-transit-line2d_1">
+      <defs>
+       <path id="solitary-transit-m613b84b043" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="70.539458" y="134.829336" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_1">
+
+      <g transform="translate(63.509458 147.960039) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <defs>
+        <path id="solitary-transit-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="solitary-transit-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+        <path id="solitary-transit-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#solitary-transit-LinLibertineO-2212" />
+       <use xlink:href="#solitary-transit-LinLibertineO-33" transform="translate(54.999985 0)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-xtick_2">
+     <g id="solitary-transit-line2d_2">
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="127.521988" y="134.829336" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_2">
+
+      <g transform="translate(120.491988 147.960039) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <defs>
+        <path id="solitary-transit-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#solitary-transit-LinLibertineO-2212" />
+       <use xlink:href="#solitary-transit-LinLibertineO-32" transform="translate(54.999985 0)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-xtick_3">
+     <g id="solitary-transit-line2d_3">
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="184.504518" y="134.829336" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_3">
+
+      <g transform="translate(177.474518 147.960039) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <defs>
+        <path id="solitary-transit-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#solitary-transit-LinLibertineO-2212" />
+       <use xlink:href="#solitary-transit-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-xtick_4">
+     <g id="solitary-transit-line2d_4">
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="241.487048" y="134.829336" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_4">
+
+      <g transform="translate(239.254548 147.960039) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-xtick_5">
+     <g id="solitary-transit-line2d_5">
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="298.469578" y="134.829336" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_5">
+
+      <g transform="translate(294.052078 147.960039) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-31" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-xtick_6">
+     <g id="solitary-transit-line2d_6">
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="355.452108" y="134.829336" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_6">
+
+      <g transform="translate(351.034608 147.960039) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-32" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-xtick_7">
+     <g id="solitary-transit-line2d_7">
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="412.434639" y="134.829336" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_7">
+
+      <g transform="translate(408.017139 147.960039) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-33" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="solitary-transit-matplotlib.axis_2">
+    <g id="solitary-transit-ytick_1">
+     <g id="solitary-transit-line2d_8">
+      <defs>
+       <path id="solitary-transit-m0dce491828" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#solitary-transit-m0dce491828" x="46.445" y="124.366603" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_8">
+
+      <g transform="translate(24.555 127.681954) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <defs>
+        <path id="solitary-transit-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#solitary-transit-LinLibertineO-30" />
+       <use xlink:href="#solitary-transit-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-ytick_2">
+     <g id="solitary-transit-line2d_9">
+      <g>
+       <use xlink:href="#solitary-transit-m0dce491828" x="46.445" y="87.989484" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_9">
+
+      <g transform="translate(24.555 91.304836) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <defs>
+        <path id="solitary-transit-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-ytick_3">
+     <g id="solitary-transit-line2d_10">
+      <g>
+       <use xlink:href="#solitary-transit-m0dce491828" x="46.445" y="51.612366" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_10">
+
+      <g transform="translate(24.555 54.927718) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-30" />
+       <use xlink:href="#solitary-transit-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-31" transform="translate(68.499969 0)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-text_11">
+
+     <g transform="translate(18.097344 117.543153) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c" class="labels">
+      <defs>
+       <path id="solitary-transit-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-2f" d="M 1875 4134  L 1613 4134  L 96 -378  L 358 -378  L 1875 4134  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#solitary-transit-LinLibertineO-45" />
+      <use xlink:href="#solitary-transit-LinLibertineO-6c" transform="translate(55.699997 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-65" transform="translate(82.099991 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-76" transform="translate(126.799988 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-61" transform="translate(176.499985 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-74" transform="translate(222.199982 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-69" transform="translate(253.799973 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-6f" transform="translate(280.899963 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-6e" transform="translate(331.299957 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-20" transform="translate(385.499954 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-2f" transform="translate(410.499939 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-20" transform="translate(442.799927 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-64" transform="translate(467.799911 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-65" transform="translate(518.399902 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-70" transform="translate(563.099899 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-74" transform="translate(614.999893 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-68" transform="translate(646.599884 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="solitary-transit-line2d_11">
+    <path d="M 150.315 124.283335  L 165.863721 124.166268  L 174.344842 123.923583  L 179.998923 123.6009  L 185.653003 123.039565  L 189.893563 122.363023  L 192.720604 121.731845  L 195.547644 120.905324  L 198.374684 119.825819  L 201.201724 118.420666  L 204.028765 116.599735  L 205.442285 115.499964  L 206.855805 114.253742  L 208.269325 112.844437  L 209.682845 111.254432  L 211.096365 109.465364  L 212.509885 107.458502  L 213.923406 105.215282  L 215.336926 102.718031  L 216.750446 99.95093  L 218.163966 96.901222  L 219.577486 93.560723  L 222.404526 86.0085  L 225.231567 77.394527  L 229.472127 63.229421  L 232.299167 53.902049  L 233.712687 49.617162  L 235.126207 45.764081  L 236.539728 42.478545  L 237.953248 39.886402  L 239.366768 38.093637  L 240.780288 37.177058  L 242.193808 37.177058  L 243.607328 38.093637  L 245.020848 39.886402  L 246.434369 42.478545  L 247.847889 45.764081  L 249.261409 49.617162  L 252.088449 58.482467  L 257.74253 77.394527  L 260.56957 86.0085  L 263.39661 93.560723  L 264.81013 96.901222  L 266.22365 99.95093  L 267.63717 102.718031  L 269.050691 105.215282  L 270.464211 107.458502  L 271.877731 109.465364  L 273.291251 111.254432  L 274.704771 112.844437  L 276.118291 114.253742  L 278.945331 116.599735  L 281.772372 118.420666  L 284.599412 119.825819  L 287.426452 120.905324  L 290.253492 121.731845  L 293.080533 122.363023  L 297.321093 123.039565  L 301.561653 123.488118  L 307.215734 123.858933  L 315.696855 124.139015  L 328.418536 124.276029  L 331.245576 124.282534  L 331.245576 124.282534  " clip-path="url(#solitary-transit-p62605ff492)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" class="curve" />
+    <defs>
+     <path id="solitary-transit-m7d3dc7d267" d="M 0 2  C 0.530406 2 1.03916 1.789267 1.414214 1.414214  C 1.789267 1.03916 2 0.530406 2 0  C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214  C 1.03916 -1.789267 0.530406 -2 0 -2  C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214  C -1.789267 -1.03916 -2 -0.530406 -2 0  C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214  C -1.03916 1.789267 -0.530406 2 0 2  z " class="curve" />
+    </defs>
+    <g clip-path="url(#solitary-transit-p62605ff492)">
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="150.315" y="124.283335" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="167.277241" y="124.139015" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="184.239483" y="123.210043" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="201.201724" y="118.420666" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="218.163966" y="96.901222" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="235.126207" y="45.764081" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="252.088449" y="58.482467" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="269.050691" y="105.215282" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="286.012932" y="120.401354" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="302.975174" y="123.6009" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="319.937415" y="124.209675" fill="#ffffff" stroke="#17365d" class="curve" />
+    </g>
+   </g>
+   <g id="solitary-transit-line2d_12">
+    <path d="M 59.142952 124.366592  L 159.290486 124.266239  L 170.627943 124.061557  L 178.186248 123.727215  L 183.854976 123.254117  L 187.634128 122.75883  L 191.413281 122.045804  L 195.192433 121.022321  L 197.082009 120.355563  L 198.971585 119.559424  L 200.861161 118.610366  L 202.750737 117.48126  L 204.640314 116.141149  L 206.52989 114.555161  L 208.419466 112.684651  L 210.309042 110.487716  L 212.198618 107.920243  L 214.088194 104.937702  L 215.97777 101.497938  L 217.867346 97.565221  L 219.756923 93.1158  L 221.646499 88.145085  L 223.536075 82.676369  L 227.315227 70.53605  L 231.094379 57.792661  L 232.983955 51.781001  L 234.873532 46.415046  L 236.763108 42.019778  L 238.652684 38.893835  L 240.54226 37.267836  L 242.431836 37.267836  L 244.321412 38.893835  L 246.210988 42.019778  L 248.100565 46.415046  L 249.990141 51.781001  L 253.769293 64.13616  L 257.548445 76.770594  L 259.438021 82.676369  L 261.327597 88.145085  L 263.217174 93.1158  L 265.10675 97.565221  L 266.996326 101.497938  L 268.885902 104.937702  L 270.775478 107.920243  L 272.665054 110.487716  L 274.55463 112.684651  L 276.444206 114.555161  L 278.333783 116.141149  L 280.223359 117.48126  L 282.112935 118.610366  L 284.002511 119.559424  L 285.892087 120.355563  L 289.671239 121.579959  L 293.450392 122.434598  L 297.229544 123.029044  L 302.898272 123.597461  L 308.567001 123.924894  L 318.014881 124.191604  L 333.13149 124.326884  L 374.702165 124.365931  L 421.941568 124.366592  L 421.941568 124.366592  " clip-path="url(#solitary-transit-p62605ff492)" fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <defs>
+     <path id="solitary-transit-m3c25561f9c" d="M -2 2  L 2 2  L 2 -2  L -2 -2  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#solitary-transit-p62605ff492)">
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="59.142952" y="124.366592" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="83.707441" y="124.366542" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="108.271931" y="124.365931" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="132.836421" y="124.359118" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="157.40091" y="124.283221" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="181.9654" y="123.441506" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="206.52989" y="114.555161" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="231.094379" y="57.792661" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="255.658869" y="70.53605" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="280.223359" y="117.48126" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="304.787848" y="123.727215" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="329.352338" y="124.309053" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="353.916828" y="124.361437" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="378.481317" y="124.366139" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="403.045807" y="124.36656" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="solitary-transit-patch_3">
+    <path d="M 46.445 134.829336  L 46.445 26.714314  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="solitary-transit-patch_4">
+    <path d="M 46.445 134.829336  L 434.63952 134.829336  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="solitary-transit-axes_2">
+   <g id="solitary-transit-patch_5">
+    <path d="M 46.445 264.299135  L 434.63952 264.299135  L 434.63952 156.184113  L 46.445 156.184113  L 46.445 264.299135  z " fill="none" />
+   </g>
+   <g id="solitary-transit-matplotlib.axis_3">
+    <g id="solitary-transit-xtick_8">
+     <g id="solitary-transit-line2d_13">
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="70.539458" y="264.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_12">
+
+      <g transform="translate(63.509458 277.429838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-2212" />
+       <use xlink:href="#solitary-transit-LinLibertineO-33" transform="translate(54.999985 0)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-xtick_9">
+     <g id="solitary-transit-line2d_14">
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="127.521988" y="264.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_13">
+
+      <g transform="translate(120.491988 277.429838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-2212" />
+       <use xlink:href="#solitary-transit-LinLibertineO-32" transform="translate(54.999985 0)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-xtick_10">
+     <g id="solitary-transit-line2d_15">
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="184.504518" y="264.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_14">
+
+      <g transform="translate(177.474518 277.429838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-2212" />
+       <use xlink:href="#solitary-transit-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-xtick_11">
+     <g id="solitary-transit-line2d_16">
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="241.487048" y="264.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_15">
+
+      <g transform="translate(239.254548 277.429838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-xtick_12">
+     <g id="solitary-transit-line2d_17">
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="298.469578" y="264.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_16">
+
+      <g transform="translate(294.052078 277.429838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-31" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-xtick_13">
+     <g id="solitary-transit-line2d_18">
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="355.452108" y="264.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_17">
+
+      <g transform="translate(351.034608 277.429838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-32" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-xtick_14">
+     <g id="solitary-transit-line2d_19">
+      <g>
+       <use xlink:href="#solitary-transit-m613b84b043" x="412.434639" y="264.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_18">
+
+      <g transform="translate(408.017139 277.429838) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-33" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-text_19">
+
+     <g transform="translate(178.965502 290.982104) scale(0.105 -0.105)" fill="#1c1c1c" class="labels">
+      <defs>
+       <path id="solitary-transit-LinLibertineO-44" d="M 1222 538  L 1222 3610  C 1222 3834 1446 3923 1760 3923  C 3142 3923 3597 2803 3597 1818  C 3597 525 2822 205 1920 205  C 1293 205 1222 333 1222 538  z M 947 4128  C 717 4128 378 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1190 0 1459 -13 2118 -13  C 3021 -13 4211 397 4211 1971  C 4211 3162 3232 4141 2003 4141  C 1549 4141 1197 4128 947 4128  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#solitary-transit-LinLibertineO-44" />
+      <use xlink:href="#solitary-transit-LinLibertineO-69" transform="translate(70.099991 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-73" transform="translate(97.199982 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-74" transform="translate(136.199966 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-61" transform="translate(167.799957 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-6e" transform="translate(213.499954 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-63" transform="translate(267.699951 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-65" transform="translate(310.499939 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-20" transform="translate(355.199936 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-66" transform="translate(380.199921 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-72" transform="translate(411.199905 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-6f" transform="translate(448.399902 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-6d" transform="translate(498.799896 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-20" transform="translate(577.799881 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-63" transform="translate(602.799866 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-65" transform="translate(645.599854 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-6e" transform="translate(690.29985 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-74" transform="translate(744.499847 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-72" transform="translate(776.099838 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-65" transform="translate(813.299835 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-20" transform="translate(857.999832 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-2f" transform="translate(882.999817 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-20" transform="translate(915.299805 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-64" transform="translate(940.299789 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-65" transform="translate(990.89978 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-70" transform="translate(1035.599777 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-74" transform="translate(1087.499771 0)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-68" transform="translate(1119.099762 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="solitary-transit-matplotlib.axis_4">
+    <g id="solitary-transit-ytick_4">
+     <g id="solitary-transit-line2d_20">
+      <g>
+       <use xlink:href="#solitary-transit-m0dce491828" x="46.445" y="249.878757" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_20">
+
+      <g transform="translate(19.33 253.194108) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(123.499954 0.90625)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-35" transform="translate(169.999939 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-ytick_5">
+     <g id="solitary-transit-line2d_21">
+      <g>
+       <use xlink:href="#solitary-transit-m0dce491828" x="46.445" y="215.581077" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_21">
+
+      <g transform="translate(24.555 218.896428) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-30" />
+       <use xlink:href="#solitary-transit-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-ytick_6">
+     <g id="solitary-transit-line2d_22">
+      <g>
+       <use xlink:href="#solitary-transit-m0dce491828" x="46.445" y="181.283397" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" class="labels" />
+      </g>
+     </g>
+     <g id="solitary-transit-text_22">
+
+      <g transform="translate(24.555 184.598748) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#solitary-transit-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="solitary-transit-text_23">
+
+     <g transform="translate(12.81 237.646624) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c" class="labels">
+      <defs>
+       <path id="solitary-transit-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-d7" d="M 1971 1856  L 2758 2643  L 2534 2867  L 1754 2080  L 973 2867  L 742 2643  L 1530 1856  L 742 1075  L 973 851  L 1754 1632  L 2534 851  L 2758 1075  L 1971 1856  z " transform="scale(0.015625)" />
+       <path id="solitary-transit-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#solitary-transit-LinLibertineO-43" transform="translate(0 0.28125)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-68" transform="translate(64.599991 0.28125)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-61" transform="translate(118.399979 0.28125)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-6e" transform="translate(164.099976 0.28125)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-67" transform="translate(218.299973 0.28125)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-65" transform="translate(268.299957 0.28125)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-20" transform="translate(312.999954 0.28125)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-d7" transform="translate(337.999939 0.28125)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-31" transform="translate(392.999924 0.28125)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-30" transform="translate(439.499908 0.28125)" />
+      <use xlink:href="#solitary-transit-LinLibertineO-37" transform="translate(486.768253 31.015625) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="solitary-transit-line2d_23">
+    <path d="M 150.315 210.657937  L 151.72852 212.757263  L 153.14204 215.358122  L 155.96908 220.97235  L 157.3826 223.408051  L 158.796121 225.24569  L 160.209641 226.28196  L 161.623161 226.381093  L 163.036681 225.486262  L 164.450201 223.627012  L 165.863721 220.922187  L 167.277241 217.576423  L 171.517802 206.69306  L 172.931322 203.887946  L 174.344842 201.954327  L 175.758362 201.026536  L 177.171882 201.110407  L 178.585402 202.091355  L 179.998923 203.770174  L 181.412443 205.918238  L 184.239483 210.890507  L 187.066523 216.25967  L 192.720604 227.605085  L 194.134124 230.0325  L 195.547644 232.008098  L 196.961164 233.434158  L 198.374684 234.272252  L 199.788204 234.539657  L 201.201724 234.290786  L 202.615245 233.589832  L 204.028765 232.48476  L 205.442285 230.995053  L 206.855805 229.118934  L 208.269325 226.853187  L 209.682845 224.210367  L 211.096365 221.221877  L 213.923406 214.368326  L 216.750446 206.556212  L 219.577486 197.950759  L 225.231567 180.162454  L 226.645087 176.835824  L 228.058607 174.932194  L 229.472127 175.141919  L 230.885647 178.067672  L 232.299167 183.997154  L 233.712687 192.710021  L 236.539728 214.97483  L 237.953248 226.053281  L 239.366768 235.546547  L 240.780288 242.656503  L 242.193808 246.902303  L 243.607328 248.074684  L 245.020848 246.255912  L 246.434369 241.902089  L 247.847889 235.873251  L 249.261409 229.301559  L 250.674929 223.307416  L 252.088449 218.696479  L 253.501969 215.790283  L 254.915489 214.45288  L 256.329009 214.26227  L 257.74253 214.718675  L 260.56957 216.033228  L 261.98309 216.488614  L 263.39661 216.742823  L 264.81013 216.828821  L 267.63717 216.687368  L 274.704771 215.833107  L 277.531811 215.966945  L 280.358852 216.127302  L 281.772372 215.943783  L 286.012932 214.669921  L 287.426452 214.616598  L 288.839972 214.996607  L 290.253492 215.740735  L 291.667013 216.612297  L 293.080533 217.296726  L 294.494053 217.532376  L 295.907573 217.218949  L 297.321093 216.451316  L 300.148133 214.53991  L 301.561653 213.876239  L 302.975174 213.559849  L 304.388694 213.561953  L 305.802214 213.796506  L 307.215734 214.183699  L 308.629254 214.688026  L 310.042774 215.316312  L 312.869815 216.969349  L 315.696855 218.685098  L 317.110375 219.173756  L 318.523895 219.177294  L 319.937415 218.584826  L 321.350935 217.389155  L 322.764455 215.700702  L 325.591496 211.772037  L 327.005016 210.115962  L 328.418536 209.034967  L 329.832056 208.72295  L 331.245576 209.27104  L 331.245576 209.27104  " clip-path="url(#solitary-transit-p824ee3b173)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" class="curve" />
+    <g clip-path="url(#solitary-transit-p824ee3b173)">
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="150.315" y="210.657937" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="167.277241" y="217.576423" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="184.239483" y="210.890507" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="201.201724" y="234.290786" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="218.163966" y="202.342778" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="235.126207" y="203.429603" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="252.088449" y="218.696479" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="269.050691" y="216.526847" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="286.012932" y="214.669921" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="302.975174" y="213.559849" fill="#ffffff" stroke="#17365d" class="curve" />
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="319.937415" y="218.584826" fill="#ffffff" stroke="#17365d" class="curve" />
+    </g>
+   </g>
+   <g id="solitary-transit-line2d_24">
+    <path d="M 59.142952 219.825108  L 61.032528 221.151663  L 62.922104 221.36445  L 64.81168 220.403367  L 66.701256 218.455887  L 72.369984 210.980089  L 74.259561 209.492517  L 76.149137 209.018536  L 78.038713 209.595575  L 79.928289 211.084309  L 81.817865 213.217927  L 85.597017 218.106381  L 87.486594 220.249167  L 89.37617 221.874252  L 91.265746 222.818403  L 93.155322 222.965778  L 95.044898 222.244244  L 96.934474 220.640603  L 98.82405 218.234074  L 100.713626 215.233371  L 102.603203 211.992711  L 104.492779 208.982811  L 106.382355 206.707575  L 108.271931 205.581634  L 110.161507 205.80887  L 112.051083 207.313136  L 113.940659 209.760185  L 117.719812 215.597777  L 119.609388 218.241468  L 121.498964 220.51678  L 123.38854 222.466918  L 125.278116 224.121163  L 127.167692 225.376395  L 129.057268 225.990979  L 130.946845 225.704949  L 132.836421 224.40907  L 134.725997 222.241771  L 138.505149 216.678066  L 142.284301 211.342924  L 144.173877 208.987401  L 146.063454 206.893693  L 147.95303 205.181837  L 149.842606 204.004935  L 151.732182 203.477283  L 153.621758 203.626471  L 155.511334 204.392062  L 157.40091 205.666066  L 159.290486 207.3495  L 161.180063 209.379801  L 163.069639 211.70338  L 172.517519 224.248615  L 174.407095 226.354975  L 176.296672 228.18879  L 178.186248 229.714506  L 180.075824 230.910692  L 181.9654 231.764932  L 183.854976 232.272771  L 185.744552 232.436993  L 187.634128 232.265584  L 189.523705 231.769622  L 191.413281 230.961545  L 193.302857 229.85351  L 195.192433 228.456015  L 197.082009 226.776748  L 198.971585 224.819782  L 200.861161 222.585314  L 202.750737 220.069722  L 204.640314 217.266517  L 206.52989 214.167738  L 208.419466 210.766208  L 210.309042 207.058127  L 212.198618 203.045239  L 214.088194 198.735794  L 217.867346 189.285693  L 223.536075 173.815595  L 225.425651 169.352975  L 227.315227 166.646857  L 229.204803 167.240092  L 231.094379 172.669283  L 232.983955 183.589051  L 234.873532 199.01116  L 236.763108 216.377328  L 238.652684 232.574258  L 240.54226 245.071601  L 242.431836 252.354985  L 244.321412 253.836391  L 246.210988 249.953365  L 248.100565 242.426722  L 249.990141 233.921652  L 251.879717 226.917912  L 253.769293 222.632766  L 255.658869 220.845847  L 257.548445 220.550952  L 259.438021 220.740428  L 261.327597 220.814278  L 263.217174 220.586424  L 265.10675 220.109493  L 270.775478 218.320108  L 274.55463 217.407633  L 278.333783 216.780943  L 282.112935 216.359022  L 287.781663 215.960055  L 295.339968 215.662796  L 304.787848 215.505104  L 316.125305 215.52579  L 321.794034 215.657881  L 327.462762 215.499106  L 331.241914 215.900056  L 333.13149 215.885273  L 338.800219 214.951353  L 340.689795 215.292347  L 342.579371 215.9311  L 344.468947 216.363576  L 346.358523 216.197282  L 350.137675 214.753947  L 352.027252 214.512411  L 353.916828 214.963408  L 357.69598 216.585973  L 359.585556 216.828319  L 361.475132 216.493227  L 365.254285 215.198234  L 367.143861 214.829943  L 369.033437 214.764834  L 372.812589 215.11805  L 376.591741 215.652982  L 380.370894 216.308666  L 382.26047 216.479433  L 384.150046 216.353939  L 386.039622 215.870122  L 389.818774 214.343262  L 391.70835 213.857197  L 393.597926 213.92168  L 395.487503 214.62666  L 397.377079 215.832893  L 399.266655 217.198854  L 401.156231 218.284479  L 403.045807 218.695195  L 404.935383 218.215753  L 406.824959 216.888932  L 410.604112 213.07059  L 412.493688 211.581182  L 414.383264 210.972983  L 416.27284 211.458768  L 418.162416 212.980107  L 420.051992 215.221271  L 421.941568 217.687493  L 421.941568 217.687493  " clip-path="url(#solitary-transit-p824ee3b173)" fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <g clip-path="url(#solitary-transit-p824ee3b173)">
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="59.142952" y="219.825108" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="83.707441" y="215.667951" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="108.271931" y="205.581634" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="132.836421" y="224.40907" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="157.40091" y="205.666066" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="181.9654" y="231.764932" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="206.52989" y="214.167738" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="231.094379" y="172.669283" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="255.658869" y="220.845847" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="280.223359" y="216.549435" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="304.787848" y="215.505104" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="329.352338" y="215.690473" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="353.916828" y="214.963408" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="378.481317" y="215.987996" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="403.045807" y="218.695195" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="solitary-transit-patch_6">
+    <path d="M 46.445 264.299135  L 46.445 156.184113  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="solitary-transit-patch_7">
+    <path d="M 46.445 264.299135  L 434.63952 264.299135  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="solitary-transit-legend_1">
+   <g id="solitary-transit-line2d_25">
+    <path d="M 155.42976 10.925  L 166.82976 10.925  L 178.22976 10.925  " fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" class="curve" />
+    <g>
+     <use xlink:href="#solitary-transit-m7d3dc7d267" x="166.82976" y="10.925" fill="#ffffff" stroke="#17365d" class="curve" />
+    </g>
+   </g>
+   <g id="solitary-transit-text_24">
+
+    <g transform="translate(183.92976 14.25) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+     <defs>
+      <path id="solitary-transit-LinLibertineOI-4c" d="M 749 486  C 710 307 608 211 352 192  L 154 173  C 128 147 115 45 141 -13  C 429 -6 659 0 909 0  L 2208 0  C 2374 0 2938 -13 2938 -13  C 3034 346 3174 710 3309 1043  C 3270 1075 3187 1101 3130 1088  C 2950 691 2656 250 2189 250  L 1485 250  C 1331 250 1242 333 1242 480  C 1242 506 1248 538 1254 570  L 1856 3642  C 1888 3821 1990 3910 2253 3936  L 2451 3955  C 2477 3981 2490 4083 2464 4141  C 2176 4134 1946 4128 1696 4128  C 1453 4128 1165 4134 883 4141  C 864 4115 845 3987 864 3955  L 1082 3936  C 1325 3910 1395 3827 1363 3642  L 749 486  z " transform="scale(0.015625)" />
+      <path id="solitary-transit-LinLibertineOI-64" d="M 2208 1242  C 1894 666 1530 230 1280 230  C 1075 230 1030 602 1030 960  C 1030 1638 1510 2579 2099 2579  C 2342 2579 2502 2246 2502 2022  C 2502 1875 2394 1581 2208 1242  z M 2208 742  L 2163 576  C 2125 422 2099 301 2099 224  C 2099 102 2144 -64 2362 -64  C 2758 -64 3014 192 3181 557  C 3142 608 3117 659 3034 659  C 2861 422 2739 320 2675 320  C 2656 320 2598 333 2598 410  C 2598 467 2637 646 2662 768  L 3341 3731  C 3437 4147 3501 4403 3501 4403  C 3501 4448 3482 4467 3424 4467  C 3251 4403 2790 4320 2528 4301  L 2509 4147  C 2509 4128 2515 4115 2541 4115  L 2739 4102  C 2822 4102 2874 4064 2874 3923  C 2874 3853 2854 3738 2829 3603  L 2592 2458  L 2586 2458  C 2509 2650 2323 2810 2080 2810  C 1395 2810 518 1862 518 858  C 518 506 608 -64 1171 -64  C 1504 -64 1805 192 2189 755  L 2208 742  z " transform="scale(0.015625)" />
+      <path id="solitary-transit-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#solitary-transit-LinLibertineOI-4c" transform="translate(0 0.203125)" />
+     <use xlink:href="#solitary-transit-LinLibertineO-2f" transform="translate(51.899994 0.203125)" />
+     <use xlink:href="#solitary-transit-LinLibertineOI-64" transform="translate(84.199982 0.203125)" />
+     <use xlink:href="#solitary-transit-LinLibertineO-3d" transform="translate(148.759973 0.203125)" />
+     <use xlink:href="#solitary-transit-LinLibertineO-33" transform="translate(219.419955 0.203125)" />
+     <use xlink:href="#solitary-transit-LinLibertineO-32" transform="translate(265.91994 0.203125)" />
+    </g>
+   </g>
+   <g id="solitary-transit-line2d_26">
+    <path d="M 226.01476 10.925  L 237.41476 10.925  L 248.81476 10.925  " fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <g>
+     <use xlink:href="#solitary-transit-m3c25561f9c" x="237.41476" y="10.925" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="solitary-transit-text_25">
+
+    <g transform="translate(254.51476 14.25) scale(0.095 -0.095)" fill="#1c1c1c" class="labels">
+     <defs>
+      <path id="solitary-transit-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+      <path id="solitary-transit-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#solitary-transit-LinLibertineOI-4c" transform="translate(0 0.203125)" />
+     <use xlink:href="#solitary-transit-LinLibertineO-2f" transform="translate(51.899994 0.203125)" />
+     <use xlink:href="#solitary-transit-LinLibertineOI-64" transform="translate(84.199982 0.203125)" />
+     <use xlink:href="#solitary-transit-LinLibertineO-3d" transform="translate(148.759973 0.203125)" />
+     <use xlink:href="#solitary-transit-LinLibertineO-36" transform="translate(219.419955 0.203125)" />
+     <use xlink:href="#solitary-transit-LinLibertineO-34" transform="translate(265.91994 0.203125)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="solitary-transit-p62605ff492">
+   <rect x="46.445" y="26.714314" width="388.19452" height="108.115022" />
+  </clipPath>
+  <clipPath id="solitary-transit-p824ee3b173">
+   <rect x="46.445" y="156.184113" width="388.19452" height="108.115022" />
+  </clipPath>
+ </defs>
+</svg>

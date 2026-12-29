@@ -1,0 +1,28 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# HighOrderSpectral.jl
+
+> Follow a periodic free surface over a flat bed with gravity, inviscid potential flow and one or two horizontal coordinates.
+
+Use Julia 1.10 or later. Follow [installation](README.md) and use an odd grid for the first comparison. This train uses the steady solve of Clamond and Dutykh (2018) and the consistent evolution of West and coauthors (1987). The expected relative discrepancy is about one part per million in one nonlinear period at unit gravity and wavenumber.
+
+```julia
+using HighOrderSpectral
+p = HOSProblem(PeriodicDomain(33,2pi); order=5, gravity=1)
+w = stokes_wave(p; steepness=0.1)
+v = deepcopy(w.state)
+t = 2pi/w.speed
+evolve!(v,p,t; rtol=1e-10)
+change = sqrt(sum(abs2,v.eta-w.state.eta)/sum(abs2,w.state.eta))
+phase = angle(v.eta[2]/w.state.eta[2])
+@assert 1e-8 < change < 1e-4
+println((; change, phase))
+```
+
+The fields are Fourier-series coefficients. The first axis is packed. The mean is the first element and no endpoint is repeated in physical space. Positive position follows increasing node index. Length and time units fix gravity and potential units. The water depth is positive or infinite. A periodic box from WaterWaveBase supplies depth, gravity and density. The default density for a PeriodicDomain is one. Density multiplies energies and horizontal momentum. Use excess_volume for signed drift. The total volume is infinite in deep water.
+
+The state is mutable. Use a new problem per concurrent task. Import WaveTimeSteppers for non-default methods and controllers. Read accepted time and rejection counts before evaluating diagnostics. An unadjusted West system admits energy relaxation. A velocity-only evolution following Dommermuth and Yue (1987) can change the mean. Even endpoint cosines can change momentum. A return error can hide a phase error. Compare fixed-time phases and refine the step, resolution, order and precision separately.
+
+Run [the travelling train](docs/examples/tut_stokes.jl), [order and precision](docs/examples/tut_zakharov_order.jl), [time integration](docs/examples/tut_time_integrators.jl) and [a directional sea with restart](docs/examples/tut_random_sea.jl). Each script starts a separate experiment. Run its five parts in order in one session.
+
+Use the [reference](docs/src/reference.md), [model definitions](docs/models.json), [notation](docs/notation.json), [measurements](docs/numbers.json), [checkpoint rules](docs/src/output.md), [verification tests](docs/src/verification.md) and [sources](docs/refs.bib). The [mathematical manual](docs/manual/manual.typ) gives the derivations. See [CITATION.cff](CITATION.cff) for credit and [LICENSE](LICENSE) for AGPL-3.0-only.

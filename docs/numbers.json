@@ -1,0 +1,12 @@
+{
+  "resonant-fraction": {"value": 0.2928932188134525, "digits": 6},
+  "train-phase": {"header": ["Observable","Order five"],
+                  "digits": [0,0],
+                  "rows": [["Carrier angle in radians","6.96e-07"],
+                           ["Crest shift in wavelengths","-6.38e-08"],
+                           ["Aligned relative error","7.89e-07"]]},
+  "period-errors": {"header": ["Order","Relative elevation error"],
+                    "digits": [0,0], "rows": [[3,"1.43e-04"],[5,"1.03e-06"],[7,"8.24e-09"]]},
+  "adjustment-scores": {"header": ["Ramp in periods","Fluctuating","Bound"],
+                        "digits": [0,0,0], "rows": [[0,"1.91e-05","2.18e-05"],[2,"3.14e-08","1.90e-05"],[4,"1.63e-09","1.91e-05"]]}
+}
