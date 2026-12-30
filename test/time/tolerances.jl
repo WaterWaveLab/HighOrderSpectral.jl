@@ -52,7 +52,9 @@ end
     ref = copy_state(w)
     evolve!(ref, p, 10pi; rtol=1e-12)
     errors = [maximum(abs.(oscillating(r.u) .- oscillating(ref))) for r in runs]
-    @test maximum(errors) < 2 * errors[1] + 1e-12
+    @test maximum(errors) < 1e-9
+    @test all(r -> oscillating(r.u) == oscillating(runs[1].u), runs)
+    @test all(r -> r.u.psi[2:end] == runs[1].u.psi[2:end], runs)
 end
 
 @testset "The steps are the same in every system of units" begin

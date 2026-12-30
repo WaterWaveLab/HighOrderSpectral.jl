@@ -2,6 +2,14 @@
 
 # Changelog
 
+## Version 0.1.2
+
+Deep-water surface rates, velocities and their linearization now use the
+oscillating elevation before forming nonlinear products. This prevents
+roundoff from a large mean level from changing the waves or the time steps.
+The mean still drives the potential through gravity. Finite-depth calculations
+and potential traces at the original reference plane keep the full elevation.
+
 ## Version 0.1.1
 
 All four worked tutorials (`tutorial-stokes`, `tutorial-zakharov-order`, `tutorial-time-integrators`, and `tutorial-random-sea`) now ship eight new static SVG illustrations (`train-profile`, `train-momentum`, `order-input`, `order-error`, `step-train`, `step-growth`, `sea-spreading`, and `sea-restart`) and four simulation-based wave animations (`train-motion`, `order-motion`, `step-encounter`, and `sea-passage`) delivered as looping GIFs for the online pages paired with four-panel static key-frame SVG montages in the Typst manual.

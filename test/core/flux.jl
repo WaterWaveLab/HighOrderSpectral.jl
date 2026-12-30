@@ -166,6 +166,40 @@ end
     @test surface_velocity!(similar(u.psi),p,u) ≈ [2,0,1] atol=20eps()
 end
 
+@testset "A change of level preserves deep-water surface rates only" begin
+    d = PeriodicDomain(16, 2pi)
+    for truncation in (West(), DommermuthYue())
+        p = HOSProblem(d; depth=Inf, order=4, gravity=2.0, truncation)
+        u = WaveState(p)
+        u.eta[2], u.psi[2] = 0.05, -0.05im
+        v = copy(u)
+        v.eta[1] = 1000
+        a, b = residual(p,u), residual(p,v)
+        @test a.eta == b.eta && a.psi[2:end] == b.psi[2:end]
+        @test b.psi[1] - a.psi[1] ≈ -2000
+        @test dirichlet_neumann!(similar(u.eta),p,u) == dirichlet_neumann!(similar(v.eta),p,v)
+        @test surface_velocity!(similar(u.eta),p,u) == surface_velocity!(similar(v.eta),p,v)
+        shift = WaveState(p)
+        shift.eta[1] = 1
+        rate = jacobian_action(p,v,shift)
+        @test iszero(rate.eta) && rate.psi == -p.gravity * shift.eta
+        @test v.eta[1] == 1000
+    end
+
+    # At finite depth the same shift changes the distance to the bed.
+    q = HOSProblem(d; depth=1.0, order=2)
+    u = WaveState(q)
+    u.psi[2] = 0.5
+    u.eta[1] = 0.25
+    @test residual(q,u).eta[2] ≈ (tanh(1.0) + 0.25 * sech(1.0)^2) * u.psi[2]
+
+    # The exported potential is evaluated at the original plane even in deep water.
+    p = HOSProblem(d; depth=Inf, order=2)
+    traces = [zeros(ComplexF64,velocity_grid(p).spectral_size) for _ in 1:p.order]
+    flat_traces!(traces,p,u)
+    @test traces[2][2] ≈ -u.eta[1] * u.psi[2]
+end
+
 @testset "Flat traces retain the harmonics of the order-by-order Dirichlet condition" begin
     p = HOSProblem(PeriodicDomain(6,2pi); order=3)
     u = WaveState(p)

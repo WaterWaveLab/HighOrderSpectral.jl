@@ -5,6 +5,16 @@ function lift_state!(p, u)
     lift!(p.work.psi, p.band, u.psi)
 end
 
+# In infinite depth a constant elevation shifts only the reference plane
+# (West1987, p. 11806, Eqs. (18) and (19)). Remove it before forming powers
+# that would cancel in the surface rates. The fixed-plane traces still use
+# lift_state! directly, and the linear gravity term uses the original state.
+function lift_surface!(op, u, depth)
+    lift_state!(op, u)
+    isinf(depth) && (op.work.eta[1] = 0)
+    nothing
+end
+
 function multiplier_values!(out, p, spectrum, multiplier)
     tmp = p.padded_fft.scratch
     @. tmp = multiplier * spectrum
@@ -196,7 +206,7 @@ function _dirichlet_neumann!(out,p,u)
         @. out = p.base.flat * u.psi
     else
         op = p.spatial
-        lift_state!(op, u)
+        lift_surface!(op, u, p.depth)
         triangle!(op, true)
         gradients!(op, false)
         horizontal_flux!(op)
@@ -231,9 +241,9 @@ function top_speed!(p)
     end
 end
 
-function velocity_sum!(p, u)
+function velocity_sum!(p, u, depth)
     w = p.work
-    lift_state!(p, u)
+    lift_surface!(p, u, depth)
     p.order > 1 && triangle!(p, false)
     if p.order >= 3
         fill!(w.slope2, 0)
@@ -275,7 +285,7 @@ function surface_velocity_grid!(out::Array{T,D}, p::HOSProblem{T,D}, u::WaveStat
     guarded(() -> _surface_velocity_grid!(out,p,u),p)
 end
 function _surface_velocity_grid!(out,p,u)
-    copyto!(out, velocity_sum!(velocity_workspace(p),u))
+    copyto!(out, velocity_sum!(velocity_workspace(p),u,p.depth))
 end
 
 """
@@ -307,7 +317,7 @@ function _surface_velocity!(out,p,u)
         @. out = p.base.flat * u.psi
     else
         op = p.spatial
-        speed = velocity_sum!(op,u)
+        speed = velocity_sum!(op,u,p.depth)
         restrict!(out, op.band, forward!(op.padded_fft.scratch, op.padded_fft, speed))
     end
     out
@@ -385,7 +395,7 @@ end
 function _nonlinear_rates!(du,p,u)
     p.force_calls[] += 1
     if !(p.truncation isa West && p.order == 1)
-        lift_state!(p.spatial, u)
+        lift_surface!(p.spatial, u, p.depth)
     end
     if p.truncation isa West
         west_rates!(du,p.spatial)

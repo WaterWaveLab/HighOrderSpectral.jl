@@ -75,14 +75,15 @@ function _jacobian!(out,p,u,v)
         return out
     end
     w, fft, scale = op.work, op.padded_fft, op.scale
-    lift_state!(op,u)
+    lift_surface!(op, u, p.depth)
     traces = [similar(w.trace) for _ in 1:m]
     triangle!(op,false,traces)
-    rates = trace_tangent(p,v,op,traces)
     a = lift!(similar(w.eta),op.band,v.eta)
-    b = rates[1]
+    isinf(p.depth) && (a[1] = 0)
     α = backward!(similar(w.field),fft,copyto!(fft.scratch,a))
     α .*= scale
+    rates = trace_tangent(p,v,op,traces,α)
+    b = rates[1]
     S, dS, dC, dQ = ntuple(_ -> zero(w.field),4)
     for k in op.symbols.grad
         x,y,dx,dy = map(z -> derivative_values!(similar(w.field),op,z,k),(w.eta,w.psi,a,b))
@@ -138,14 +139,11 @@ function _jacobian!(out,p,u,v)
 end
 
 # Differentiate the triangular solve with respect to a general perturbation.
-function trace_tangent(p, du, op, traces)
+function trace_tangent(p, du, op, traces, δη)
     fft, w = op.padded_fft, op.work
     rates = [similar(w.trace) for _ in 1:p.order]
     lift!(rates[1], op.band, du.psi)
     p.order == 1 && return rates
-    δη = similar(w.field)
-    backward!(δη, fft, lift!(fft.scratch, op.band, du.eta))
-    δη .*= op.scale
     for row in w.traces
         fill!(row, 0)
     end
