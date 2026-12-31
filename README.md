@@ -41,9 +41,9 @@ The state changes in place. Preserve a copy before evolving. Odd grids retain bo
 
 ## Experiments and proofs
 
-Run [the travelling train](docs/examples/tut_stokes.jl), [order and precision](docs/examples/tut_zakharov_order.jl), [time integration](docs/examples/tut_time_integrators.jl) and [a directional sea with restart](docs/examples/tut_random_sea.jl). Each script starts a separate experiment. Run its five parts in order in one session.
+Follow the four progressive tutorials ([the travelling train](https://waterwavelab.org/docs/HighOrderSpectral/tutorial-stokes.html), [order and precision](https://waterwavelab.org/docs/HighOrderSpectral/tutorial-zakharov-order.html), [time integration](https://waterwavelab.org/docs/HighOrderSpectral/tutorial-time-integrators.html) and [a directional sea with restart](https://waterwavelab.org/docs/HighOrderSpectral/tutorial-random-sea.html)), with runnable scripts in `docs/examples/` (`make tutorials`). Each script starts a separate experiment; run its five parts in order in one session.
 
-The [model catalogue](docs/src/models.md) and [bibliography](docs/refs.bib) give the sources for the equations, methods and examples. The [manual source](docs/manual/manual.typ) includes the proofs and the [online guide](docs/src/index.md) leads to the same measured values and programs. The [reference](docs/src/reference.md) lists the public calls. Read the [verification guide](docs/src/verification.md) before interpreting a small energy or return error. The release documentation belongs at [WaterWaveLab](https://waterwavelab.org/docs/HighOrderSpectral/).
+The [model catalogue](https://waterwavelab.org/docs/HighOrderSpectral/models.html) and [bibliography](docs/refs.bib) give the sources for the equations, methods and examples. The [mathematical manual](https://waterwavelab.org/docs/HighOrderSpectral/manual.pdf) (built from [docs/manual/manual.typ](docs/manual/manual.typ)) includes every proof, and the [online documentation](https://waterwavelab.org/docs/HighOrderSpectral/) leads to the same measured values and programs. The [API reference](https://waterwavelab.org/docs/HighOrderSpectral/reference.html) lists the public calls. Read the [verification guide](https://waterwavelab.org/docs/HighOrderSpectral/verification.html) before interpreting a small energy or return error.
 
 ## Citation and licence
 
