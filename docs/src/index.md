@@ -57,10 +57,10 @@ A positive residual angle means a lag. A pure translation would shift the crest 
 
 ## Choose the equations
 
-Use consistent units and a single-valued graph over a flat bed. The model omits breaking, viscosity, currents imposed from outside, vorticity and surface tension. The [model catalogue](models.md) gives the assumptions behind each choice.
+Use consistent units and a single-valued graph over a flat or uneven periodic bed. The core flat-bed solvers are inviscid and unforced, while `VariableBedHOSProblem` adds uneven bathymetry, capillarity and visco-potential damping, `MELHOSProblem` tracks Lagrangian or mixed surface markers, and `adjoint_action`, `trajectory_adjoint` and `extract_offshore_boundary` supply exact discrete gradients and offshore boundary coupling. The [model catalogue](models.md) gives the assumptions behind each choice.
 
 [models](@models)
 
 ## Run a controlled experiment
 
-Start with [one train](tutorial-stokes.md) to test the period and the momentum. Vary [order and precision](tutorial-zakharov-order.md) before comparing [time methods](tutorial-time-integrators.md). Finish with [a directional sea and restart](tutorial-random-sea.md). Run the five parts of each tutorial in order. Use the [reference](reference.md) for signatures and the [verification guide](verification.md) to design a refinement study.
+Start with [one train](tutorial-stokes.md) to test the period and the momentum. Vary [order and precision](tutorial-zakharov-order.md) before comparing [time methods](tutorial-time-integrators.md) and [a directional sea with restart](tutorial-random-sea.md). Then explore [variable bathymetry and visco-potential damping](tutorial-variable-bed-hos.md), [mixed Eulerian–Lagrangian markers](tutorial-mel-hos.md) and [discrete adjoints and offshore coupling](tutorial-adjoint-coupling.md). Run the five parts of each tutorial in order. Use the [reference](reference.md) for signatures and the [verification guide](verification.md) to design a refinement study.

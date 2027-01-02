@@ -2,6 +2,16 @@
 
 # Changelog
 
+## Version 0.2.0
+
+Added periodic variable-bathymetry HOS (`VariableBedHOSProblem`) with independent surface and bottom expansion orders following Gouin, Ducrozet and Ferrant (2016) and Liu and Yue (1998), optional surface tension, and diagonal visco-potential free-surface and bottom boundary-layer damping following Dutykh and Dias (2007) and Dutykh (2009), defaulting to `LawsonDP54()` when viscosity is nonzero and checking column wetness at every step.
+
+Added mixed Eulerian–Lagrangian moving surface markers (`MELHOSProblem`, `MELWaveState`, `mel_state`, `mel_reconstruct`, `mel_regrid!`, `mel_step!`) supporting `:eulerian`, `:semi_lagrangian`, and `:lagrangian` marker velocities in one and two dimensions following Fouques and Pákozdi (2020), with Fourier–Newton coordinate inversion and Stokes-drift tracking.
+
+Added exact matrix-free discrete adjoints (`adjoint_action`, `adjoint_action!`, `hos_adjoint_step`, `hos_adjoint_evolve`) with Griewank–Walther binomial checkpointing (`WaterWaveBase.checkpoint_schedule`), interior incident wavefield continuation (`OffshoreHandoff`, `extract_offshore_boundary`), and Ducrozet et al. (2014) nonlinear incident–scattered wave decomposition (`nonlinear_wave_decomposition`).
+
+Expanded the manual (117 pages) and online documentation (23 pages) with three new five-act tutorials (`tutorial-variable-bed-hos`, `tutorial-mel-hos`, `tutorial-adjoint-coupling`), a Blender Cycles three-dimensional mound-refraction rendering, two new animations, updated model cards and compatibility table, and repaired the AGPL-3.0-only wording in `COMMERCIAL.md`.
+
 ## Version 0.1.2
 
 Deep-water surface rates, velocities and their linearization now use the

@@ -3,7 +3,7 @@
 
 Match the order and the treatment of velocity products to the effect you need to measure.
 
-The canonical variables are those of [Zakharov1968](@cite). The height and potential are both of degree one. The package applies a final Fourier projection to every rate. Use a periodic line or rectangle at positive depth or in deep water, with consistent lengths, time and gravity. The solver intentionally omits built-in spectral filtering, wave-breaking dissipation, wind forcing, variable bathymetry and interior fluid kinematics. See [choose](@manual) for the dispersion relation and [canonical](@manual) for the invariant.
+The canonical variables are those of [Zakharov1968](@cite). The height and potential are both of degree one. The package applies a final Fourier projection to every rate. Use a periodic line or rectangle at positive depth or in deep water, with consistent lengths, time and gravity. The flat-bed core solvers intentionally omit built-in spectral filtering and wave-breaking dissipation, while `VariableBedHOSProblem` adds uneven bathymetry, capillarity and visco-potential damping and `MELHOSProblem` adds moving Lagrangian surface markers. See [choose](@manual) for the dispersion relation and [canonical](@manual) for the invariant.
 
 [hos-linear](@model)
 
@@ -12,6 +12,10 @@ The canonical variables are those of [Zakharov1968](@cite). The height and poten
 [hos-west](@model)
 
 [hos-dommermuth-yue](@model)
+
+[hos-variable-bed](@model)
+
+[hos-mel](@model)
 
 ## Test the choice
 

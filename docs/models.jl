@@ -11,3 +11,11 @@ for (tag, method, m) in (("west1", West(), 1), ("west2", West(), 2),
         println(tag, "-", name)
     end
 end
+for dom in (PeriodicDomain(9, 2pi), PeriodicDomain((9, 7), (2pi, 2pi)))
+    vb = VariableBedHOSProblem(dom; bathymetry=2.0, order=3, bottom_order=2)
+    @assert vb.bottom_order == 2
+    mel = MELHOSProblem(dom; order=3, depth=2.0)
+    @assert mel.eulerian.order == 3
+end
+println("variable-bed-hos")
+println("mel-hos")

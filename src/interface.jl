@@ -6,7 +6,12 @@ B.surface_representation(::Union{HOSProblem,PeriodicDomain}) = B.GraphSurface()
 """
     bathymetry(problem[, coordinates...])
 
-Return the constant depth below still water, positive downwards, in the same length unit as the horizontal coordinates. The default is infinite depth.
+Return the still-water depth below `z = 0`, positive downwards, in the same
+length unit as the horizontal coordinates. For `HOSProblem` and `MELHOSProblem`
+the bed is flat (defaulting to infinite depth); for `VariableBedHOSProblem`
+calling `bathymetry(problem)` returns the nodal depth array and
+`bathymetry(problem, coordinates...)` evaluates the smooth spectral bathymetry
+at the requested point.
 
 The surface variables follow [West et al. (1987)](@cite:West1987).
 

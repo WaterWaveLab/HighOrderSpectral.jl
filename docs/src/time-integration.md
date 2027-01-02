@@ -3,7 +3,7 @@
 
 Choose a method by the phase accuracy and transform cost at the physical time you need.
 
-The pair of [Cash1990](@cite) with the integrating factor of [Lawson1967](@cite) is the default. The linear part rotates every nonzero mode and shears the mean. The stepper estimates an error from two formulas sharing their stages. For an alternative import WaveTimeSteppers directly. See [step](@manual) for the propagator.
+The pair of [Cash1990](@cite) with the integrating factor of [Lawson1967](@cite) is the default for inviscid problems, while viscous `VariableBedHOSProblem` runs default to the forward-stage Dormand–Prince Lawson pair (`LawsonDP54`). The linear part rotates every nonzero mode and shears the mean. The stepper estimates an error from two formulas sharing their stages. For an alternative import WaveTimeSteppers directly. See [step](@manual) for the propagator.
 
 ```jldoctest
 using HighOrderSpectral

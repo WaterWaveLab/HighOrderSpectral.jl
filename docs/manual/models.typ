@@ -3,11 +3,33 @@
 
 = Which equations should evolve? <choose>
 
-All four choices use a periodic line or rectangle, a single inviscid irrotational fluid and gravity. The water has uniform density. The atmospheric pressure fixes the Bernoulli constant. The solver intentionally omits built-in spectral filtering, wave-breaking dissipation, wind forcing, variable bathymetry and interior fluid kinematics so that every periodic free-surface calculation remains explicit and unforced. Use the smallest model that resolves the effect under study and keep the same initial Fourier coefficients when comparing models.
+All six choices use a periodic line or rectangle, a single irrotational fluid and gravity. The water has uniform density. The atmospheric pressure fixes the Bernoulli constant. The four flat-bed inviscid solvers intentionally omit built-in spectral filtering and wave breaking so that every periodic free-surface calculation remains explicit and unforced, while the variable-bathymetry and mixed Eulerian–Lagrangian extensions add uneven beds, visco-potential damping and moving surface markers under the same API. Use the smallest model that resolves the effect under study and keep the same initial Fourier coefficients when comparing models.
 
 Read $G$ as the flat flux multiplier $k tanh(k d)$ and $W$ as the surface vertical velocity kept through amplitude degree $M$. The operation $T_M$ discards higher degrees from its entire argument. West applies that operation after multiplying. Dommermuth and Yue keep every product of the truncated velocity. This difference already matters at order one.
 
 #models()
+
+== Feature compatibility across problem types
+
+The three problem types share `PeriodicDomain`, `evolve!`, `step!`, `adaptive_step!`, `TimeStepper`, `diagnostics`, and generic floating-point precision (`Float32`, `Float64`, `Double64`, and `BigFloat`). Their specialised capabilities differ as summarised below so that you can see at a glance which workflows apply to each problem type.
+
+#block(breakable: false)[
+#set text(size: 8.8pt)
+#set par(justify: false)
+#table(
+  columns: (29%, 23%, 27%, 21%),
+  align: (left, left, left, left),
+  inset: (x: 4pt, y: 4.5pt),
+  [*Capability*], [*Flat-bed* (`HOSProblem`)], [*Uneven bed* (`VariableBedHOSProblem`)], [*Moving markers* (`MELHOSProblem`)],
+  [Bed geometry], [Flat or deep], [Periodic uneven bed], [Flat or deep],
+  [Capillarity and viscosity], [No (inviscid gravity)], [Yes (`surface_tension`, `viscosity`)], [No (inviscid gravity)],
+  [Time stepping (`evolve!`, `step!`)], [Fixed and adaptive], [Fixed and adaptive], [Fixed and adaptive],
+  [Exact invariants (`conserved_quantities`)], [Volume, energy, odd-grid momentum (`West`)], [Inviscid volume and energy (`West`)], [Monitored via `diagnostics`],
+  [HDF5 restart (`save_state`, `open_record`)], [Yes], [No (state arrays only)], [No (marker arrays only)],
+  [Discrete adjoints and checkpointing], [Yes (@adjoint-coupling)], [Not yet], [Not yet],
+  [Offshore coupling and scattered split], [Yes (@adjoint-coupling)], [Not yet], [Not yet],
+)
+]
 
 == A clock for every mode
 
@@ -34,3 +56,15 @@ Compare consecutive orders when higher bound harmonics affect the observable. At
 Choose this version to reproduce an experiment that truncates the vertical velocity alone. The mean test in @volume distinguishes the choices even when the visible crests agree.
 
 #model("hos-dommermuth-yue")
+
+== Uneven beds and viscous damping
+
+Use `VariableBedHOSProblem` when submerged shoals, bottom ripples or viscous boundary-layer attenuation modify the wave field, as derived in @variable-bed-hos.
+
+#model("hos-variable-bed")
+
+== Moving surface markers
+
+Use `MELHOSProblem` when steep crests benefit from natural marker clustering or when Lagrangian Stokes drift is required, as derived in @mel-hos.
+
+#model("hos-mel")

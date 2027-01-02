@@ -5,7 +5,8 @@ using HighOrderSpectral
 using WaveTimeSteppers
 
 const VALID_TEST_GROUPS = ("core", "time", "initial", "output", "usability", "docs", "qa",
-                           "ecosystem", "cubic", "adversarial", "all")
+                           "ecosystem", "cubic", "adversarial", "variable_bed", "mel_hos",
+                           "adjoint_coupling", "all")
 
 function selected_test_groups(args)
     isempty(args) && return Set(VALID_TEST_GROUPS)
@@ -63,7 +64,9 @@ const RUN_GROUPS = selected_test_groups(ARGS)
     end
 
     for (group,source) in (("qa","qa"),("ecosystem","ecosystem"),
-                           ("cubic","cubic_zakharov"),("adversarial","adversarial"))
+                           ("cubic","cubic_zakharov"),("adversarial","adversarial"),
+                           ("variable_bed","variable_bed"),("mel_hos","mel_hos"),
+                           ("adjoint_coupling","adjoint_coupling"))
         group in RUN_GROUPS && include(source * ".jl")
     end
 end

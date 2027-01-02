@@ -8,7 +8,7 @@
 
     #drawing("surface-geometry",caption:[The periodic surface over horizontal coordinate $x$ defines the top of each water column. Still-water depth $d$ runs from the flat bed to $z=0$, total depth is $H=d+η$, and wave height $H_w$ runs from trough to crest.],placement:none) <fig-surface-geometry>
 
-    The unknowns are the elevation of the surface and the potential there. The harmonic extension determines the boundary flux. The chapters that follow show which properties of that extension survive when the series and the grid are finite.
+    The unknowns are the elevation of the surface and the potential there. The harmonic extension determines the boundary flux. The chapters that follow show which properties of that extension survive when the series and the grid are finite, and extend the framework to uneven beds with capillarity and visco-potential damping (@variable-bed-hos), moving mixed Eulerian–Lagrangian surface markers (@mel-hos), and exact discrete adjoints, checkpointing, and offshore boundary coupling (@adjoint-coupling).
   ],
   verso: [
     #text(size:17pt,weight:"bold")[A wave as its own reference]
@@ -21,7 +21,7 @@
     Use the signed carrier angle and the actual crest in @first-wave to interpret this discrepancy. The experiment in @order-test also shows how an increase in order can eventually cost correct digits.
   ],
   guide: [
-    Start with @first-wave and @train-test for a one-hour reading path. Then compare the two phase measurements in @phase and the refinement procedure in @validation. Use @choose to select the equations and @padding to size the products. Read @step-resonance and @phase together before trusting a small return error. The four experiments in @experiments print their own checks. The notation and the calls at the end give units and conventions.
+    Start with @first-wave and @train-test for a one-hour reading path. Then compare the two phase measurements in @phase and the refinement procedure in @validation. Use @choose to select the equations and @padding to size the products. Read @step-resonance and @phase together before trusting a small return error. The four flat-bed experiments in @experiments print their own checks. Jump straight to @variable-bed-hos for uneven beds, capillarity, and visco-potential damping, to @mel-hos for moving surface markers and Stokes drift, or to @adjoint-coupling for discrete adjoints, binomial checkpointing, and offshore boundary handoffs. The notation and the calls at the end give units and conventions.
   ],
 )
 #include "first-wave.typ"
@@ -40,6 +40,9 @@
 #include "records.typ"
 #include "verification.typ"
 #include "tutorials.typ"
+#include "variable_bed.typ"
+#include "mel_hos.typ"
+#include "adjoint_coupling.typ"
 #include "notation.typ"
 
 = Calls and sources <names>

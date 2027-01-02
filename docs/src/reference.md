@@ -94,3 +94,32 @@ load_state
 open_record
 record!
 ```
+
+## Variable bathymetry and visco-potential damping
+
+```@docs
+VariableBedHOSProblem
+bed_potential!
+visco_potential_damping
+```
+
+## Mixed Eulerian–Lagrangian markers
+
+```@docs
+MELHOSProblem
+MELWaveState
+mel_particles
+mel_regrid!
+mel_rhs!
+```
+
+## Discrete adjoints and offshore coupling
+
+```@docs
+adjoint_action
+adjoint_action!
+trajectory_adjoint
+OffshoreHandoff
+extract_offshore_boundary
+nonlinear_wave_decomposition
+```

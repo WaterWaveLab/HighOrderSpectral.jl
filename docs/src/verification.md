@@ -32,4 +32,4 @@ Vary the increment and check both rates for a general perturbation. A centred di
 
 ## Compare converged observables
 
-Measure the outward phase before reversal. At fixed endpoint halve the time step twice. Repeat on a wider band with the same physical inputs, then raise order, then rebuild in a wider floating type. Compare the shared modes separately from the new tail. The solver intentionally excludes built-in spectral filtering, wave-breaking dissipation, wind forcing, variable bathymetry and interior fluid kinematics. Save the grid, precision, seed, clocks, rejected steps and diagnostic conventions with the run.
+Measure the outward phase before reversal. At fixed endpoint halve the time step twice. Repeat on a wider band with the same physical inputs, then raise order, then rebuild in a wider floating type. Compare the shared modes separately from the new tail. The flat-bed core solver intentionally excludes built-in spectral filtering and wave-breaking dissipation, while `VariableBedHOSProblem` adds uneven bathymetry, capillarity and visco-potential damping. Save the grid, precision, seed, clocks, rejected steps and diagnostic conventions with the run.

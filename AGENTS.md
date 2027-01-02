@@ -12,7 +12,7 @@ Use horizontal positions starting at zero with no duplicate endpoint. The first 
 
 ## Check a change
 
-Run [the travelling train](docs/examples/tut_stokes.jl), [order and precision](docs/examples/tut_zakharov_order.jl), [time integration](docs/examples/tut_time_integrators.jl) and [a directional sea with restart](docs/examples/tut_random_sea.jl). Each script starts a separate experiment. Run its five parts in order in one session.
+Run [the travelling train](docs/examples/tut_stokes.jl), [order and precision](docs/examples/tut_zakharov_order.jl), [time integration](docs/examples/tut_time_integrators.jl), [a directional sea with restart](docs/examples/tut_random_sea.jl), [variable bathymetry and viscous damping](docs/examples/tut_variable_bed_hos.jl), [moving surface markers](docs/examples/tut_mel_hos.jl), and [discrete adjoints and offshore coupling](docs/examples/tut_adjoint_coupling.jl). Each script starts a separate experiment. Run its five parts in order in one session.
 
 With the dependencies available in the package environment and `docs/tutorial-env`, use `make tutorials`. Run `make measure` before `make figures` to regenerate the CSVs, numbers and drawings. Set `TOOL` to the WaterWaveDocs directory if it is outside the usual sibling location and run `make docs check`. The build verifies that examples work separately and together. Run the relevant package tests and compare against a single harmonic, independent signed convolution, the known train and the adverse controls in [verification](docs/src/verification.md).
 

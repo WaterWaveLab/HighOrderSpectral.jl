@@ -8,7 +8,7 @@ export OPENBLAS_NUM_THREADS = 1
 export MKL_NUM_THREADS = 1
 export JULIA_NUM_THREADS = 1
 export RAYON_NUM_THREADS = 1
-PAGES = index models tutorial-stokes tutorial-zakharov-order tutorial-time-integrators tutorial-random-sea formulation grids aliasing cost initial-data random-seas time-integration resonance reversal stability precision output verification reference
+PAGES = index models tutorial-stokes tutorial-zakharov-order tutorial-time-integrators tutorial-random-sea tutorial-variable-bed-hos tutorial-mel-hos tutorial-adjoint-coupling formulation grids aliasing cost initial-data random-seas time-integration resonance reversal stability precision output verification reference
 .NOTPARALLEL:
 .PHONY: docs check tutorials measure figures
 docs check:
@@ -18,6 +18,9 @@ tutorials:
 	$(JULIA) --startup-file=no --project=. docs/examples/tut_zakharov_order.jl
 	$(JULIA) --startup-file=no --project=. docs/examples/tut_time_integrators.jl
 	$(JULIA) --startup-file=no --project=. docs/examples/tut_random_sea.jl
+	$(JULIA) --startup-file=no --project=. docs/examples/tut_variable_bed_hos.jl
+	$(JULIA) --startup-file=no --project=. docs/examples/tut_mel_hos.jl
+	$(JULIA) --startup-file=no --project=. docs/examples/tut_adjoint_coupling.jl
 measure:
 	$(JULIA) --startup-file=no --project=. docs/measure.jl
 figures:

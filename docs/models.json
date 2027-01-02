@@ -54,5 +54,33 @@
     "source": "See [Dommermuth1987](@cite), pp. 269 to 271, Eqs. (2.2) to (2.8) and (2.12), and the comparison in [Schaffer2008](@cite), p. 291.",
     "use": "Run `p = HOSProblem(PeriodicDomain(65, 2pi); order=3, truncation=DommermuthYue(), depth=2.0, gravity=9.81)`. Set `depth=Inf` for deep water.",
     "covers": ["dy-finite", "dy-deep"]
+  },
+  {
+    "key": "hos-variable-bed",
+    "name": "Variable-bathymetry HOS with visco-potential damping",
+    "equation": "\\begin{aligned} \\phi_z &= \\nabla\\beta\\cdot\\nabla\\phi \\quad (z = -h_0 + \\beta) \\\\ \\eta_t &= T_M[(1+|\\nabla\\eta|^2)W - \\nabla\\eta\\cdot\\nabla\\psi] - D_{\\nu}\\eta \\\\ \\psi_t &= -g\\eta + \\frac{\\sigma}{\\rho}\\Delta\\eta + \\frac{1}{2}T_M[(1+|\\nabla\\eta|^2)W^2 - |\\nabla\\psi|^2] - D_{\\nu}\\psi \\end{aligned}",
+    "symbols": [["η", "Surface elevation above still water", "m"], ["ψ", "Velocity potential evaluated on the surface", "m²/s"], ["β", "Upward bottom elevation h₀ − d(x)", "m"], ["h₀", "Reference still-water depth", "m"], ["W", "Surface vertical velocity including bottom potential through bottom order", "m/s"], ["D_ν", "Diagonal visco-potential free-surface and bottom boundary-layer damping operator", "1/s"], ["σ", "Surface tension coefficient", "N/m"], ["ρ", "Fluid density", "kg/m³"], ["M", "Surface nonlinearity order", "1"], ["M_b", "Bottom topography expansion order", "1"]],
+    "describes": "Splits the potential into the flat-bed part and a bottom correction expanded to independent bottom order about z = −h₀, plus optional capillarity and diagonal visco-potential damping on both surface fields.",
+    "assumes": "The fluid is incompressible and irrotational in the interior with positive still-water depth d(x) = h₀ − β(x) and single-valued surface elevation over a periodic box.",
+    "suits": "Choose this solver for wave shoaling over submerged mounds, Bragg scattering over bottom ripples, capillary–gravity dispersion, and viscous attenuation in finite depth.",
+    "conserves": "Inviscid West truncations conserve volume and the finite-order Hamiltonian over stationary uneven beds; visco-potential damping removes energy monotonically.",
+    "solutions": "A still lake over arbitrary positive topography is exact, and flat inviscid gravity bathymetry recovers HOSProblem bit for bit.",
+    "source": "See [Gouin2016a](@cite), Eqs. (17) to (21), [Liu1998a](@cite), Eqs. (4.6) to (4.8), [DutykhDias2007](@cite), p. 117, and [Dutykh2008a](@cite), Eq. (22).",
+    "use": "Run `p = VariableBedHOSProblem(PeriodicDomain(65, 2pi); bathymetry=x -> 1 - 0.2cos(x), order=3, bottom_order=3)`.",
+    "covers": ["variable-bed-hos"]
+  },
+  {
+    "key": "hos-mel",
+    "name": "Mixed Eulerian–Lagrangian HOS markers",
+    "equation": "\\begin{aligned} \\dot{X} &= \\alpha V, \\quad \\dot{Z} = W + (\\alpha - 1) V\\cdot\\nabla\\eta \\\\ \\dot{\\Phi} &= -g Z + (\\alpha - \\frac{1}{2})|V|^2 + \\frac{1}{2}W^2 + (\\alpha - 1)(V\\cdot\\nabla\\eta)W \\end{aligned}",
+    "symbols": [["X", "Lifted horizontal marker position", "m"], ["Z", "Marker surface elevation η(X, t)", "m"], ["Φ", "Marker surface potential ψ(X, t)", "m²/s"], ["V", "Horizontal surface fluid velocity", "m/s"], ["W", "Vertical surface fluid velocity", "m/s"], ["α", "Horizontal marker speed fraction (1, 1/2, or 0 for :lagrangian, :semi_lagrangian, or :eulerian)", "1"]],
+    "describes": "Tracks moving surface markers at fraction α of the fluid horizontal speed while inverting the smooth coordinate map by Fourier–Newton iteration to evaluate the Dirichlet–Neumann operator on a uniform grid.",
+    "assumes": "The free surface remains a single-valued periodic graph over a flat bed with positive Jacobian determinant det(∂X/∂ξ) > 0; overturning and map folding are rejected explicitly.",
+    "suits": "Choose MEL markers to cluster resolution naturally at steep crests, follow Stokes drift, and measure material kinematics.",
+    "conserves": "Resolved waves preserve volume and energy near roundoff, though pointwise material rates do not conserve the truncated Eulerian Hamiltonian at every finite order.",
+    "solutions": "At velocity_mode=:eulerian markers remain fixed horizontally; at :lagrangian particles reproduce Stokes drift in finite and deep water.",
+    "source": "See [Fouques2020](@cite), Eqs. (12) and (13), and [Stokes1880](@cite).",
+    "use": "Run `p = MELHOSProblem(PeriodicDomain(65, 2pi); order=5, depth=Inf, velocity_mode=:lagrangian)`.",
+    "covers": ["mel-hos"]
   }
 ]
